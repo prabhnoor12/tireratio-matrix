@@ -1,0 +1,13 @@
+{
+  "name": "tireratio-matrix",
+  "version": "1.0.0",
+  "description": "TireRatioMatrix — Automotive, Truck & Trailer Tire Size, Speedometer Error, Effective Axle Gear Ratio & Load Range Calculator (301 Static Pages)",
+  "private": true,
+  "scripts": {
+    "generate": "node src/generate-data.js",
+    "build": "node src/generate-data.js && node src/build.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

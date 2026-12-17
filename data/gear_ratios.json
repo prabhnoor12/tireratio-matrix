@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "slug": "31-inch-tires-3-08-gears",
+    "diaIn": 31,
+    "axleRatio": 3.08,
+    "ratioStr": "3.08",
+    "shortLabel": "31\" Tires with 3.08 Gears",
+    "rpm70Direct": 2338,
+    "rpm70SixSpd": 1613,
+    "rpm70EightSpd": 1566,
+    "rpm70TenSpd": 1487,
+    "rpm65EightSpd": 1454,
+    "rpm65TowLock": 1845,
+    "effective31Ratio": 3.08,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 3.92 is strongly recommended for gas engines or frequent towing. At 1566 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2338,
+        "rpm70Six": 1613,
+        "rpm70Eight": 1566,
+        "rpm70Ten": 1487,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2436,
+        "rpm70Six": 1681,
+        "rpm70Eight": 1632,
+        "rpm70Ten": 1550,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2512,
+        "rpm70Six": 1734,
+        "rpm70Eight": 1683,
+        "rpm70Ten": 1598,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2596,
+        "rpm70Six": 1791,
+        "rpm70Eight": 1739,
+        "rpm70Ten": 1651,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2695,
+        "rpm70Six": 1859,
+        "rpm70Eight": 1805,
+        "rpm70Ten": 1714,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2831,
+        "rpm70Six": 1953,
+        "rpm70Eight": 1897,
+        "rpm70Ten": 1801,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2975,
+        "rpm70Six": 2053,
+        "rpm70Eight": 1993,
+        "rpm70Ten": 1892,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3112,
+        "rpm70Six": 2147,
+        "rpm70Eight": 2085,
+        "rpm70Ten": 1979,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3461,
+        "rpm70Six": 2388,
+        "rpm70Eight": 2319,
+        "rpm70Ten": 2201,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3704,
+        "rpm70Six": 2556,
+        "rpm70Eight": 2482,
+        "rpm70Ten": 2356,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "31-inch-tires-3-31-gears",
+    "diaIn": 31,
+    "axleRatio": 3.31,
+    "ratioStr": "3.31",
+    "shortLabel": "31\" Tires with 3.31 Gears",
+    "rpm70Direct": 2512,
+    "rpm70SixSpd": 1734,
+    "rpm70EightSpd": 1683,
+    "rpm70TenSpd": 1598,
+    "rpm65EightSpd": 1563,
+    "rpm65TowLock": 1983,
+    "effective31Ratio": 3.31,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2338,
+        "rpm70Six": 1613,
+        "rpm70Eight": 1566,
+        "rpm70Ten": 1487,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2436,
+        "rpm70Six": 1681,
+        "rpm70Eight": 1632,
+        "rpm70Ten": 1550,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2512,
+        "rpm70Six": 1734,
+        "rpm70Eight": 1683,
+        "rpm70Ten": 1598,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2596,
+        "rpm70Six": 1791,
+        "rpm70Eight": 1739,
+        "rpm70Ten": 1651,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2695,
+        "rpm70Six": 1859,
+        "rpm70Eight": 1805,
+        "rpm70Ten": 1714,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2831,
+        "rpm70Six": 1953,
+        "rpm70Eight": 1897,
+        "rpm70Ten": 1801,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2975,
+        "rpm70Six": 2053,
+        "rpm70Eight": 1993,
+        "rpm70Ten": 1892,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3112,
+        "rpm70Six": 2147,
+        "rpm70Eight": 2085,
+        "rpm70Ten": 1979,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3461,
+        "rpm70Six": 2388,
+        "rpm70Eight": 2319,
+        "rpm70Ten": 2201,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3704,
+        "rpm70Six": 2556,
+        "rpm70Eight": 2482,
+        "rpm70Ten": 2356,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "31-inch-tires-3-55-gears",
+    "diaIn": 31,
+    "axleRatio": 3.55,
+    "ratioStr": "3.55",
+    "shortLabel": "31\" Tires with 3.55 Gears",
+    "rpm70Direct": 2695,
+    "rpm70SixSpd": 1859,
+    "rpm70EightSpd": 1805,
+    "rpm70TenSpd": 1714,
+    "rpm65EightSpd": 1676,
+    "rpm65TowLock": 2127,
+    "effective31Ratio": 3.55,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2338,
+        "rpm70Six": 1613,
+        "rpm70Eight": 1566,
+        "rpm70Ten": 1487,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2436,
+        "rpm70Six": 1681,
+        "rpm70Eight": 1632,
+        "rpm70Ten": 1550,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2512,
+        "rpm70Six": 1734,
+        "rpm70Eight": 1683,
+        "rpm70Ten": 1598,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2596,
+        "rpm70Six": 1791,
+        "rpm70Eight": 1739,
+        "rpm70Ten": 1651,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2695,
+        "rpm70Six": 1859,
+        "rpm70Eight": 1805,
+        "rpm70Ten": 1714,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2831,
+        "rpm70Six": 1953,
+        "rpm70Eight": 1897,
+        "rpm70Ten": 1801,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2975,
+        "rpm70Six": 2053,
+        "rpm70Eight": 1993,
+        "rpm70Ten": 1892,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3112,
+        "rpm70Six": 2147,
+        "rpm70Eight": 2085,
+        "rpm70Ten": 1979,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3461,
+        "rpm70Six": 2388,
+        "rpm70Eight": 2319,
+        "rpm70Ten": 2201,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3704,
+        "rpm70Six": 2556,
+        "rpm70Eight": 2482,
+        "rpm70Ten": 2356,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "31-inch-tires-3-73-gears",
+    "diaIn": 31,
+    "axleRatio": 3.73,
+    "ratioStr": "3.73",
+    "shortLabel": "31\" Tires with 3.73 Gears",
+    "rpm70Direct": 2831,
+    "rpm70SixSpd": 1953,
+    "rpm70EightSpd": 1897,
+    "rpm70TenSpd": 1801,
+    "rpm65EightSpd": 1761,
+    "rpm65TowLock": 2235,
+    "effective31Ratio": 3.73,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 3.73 gears with 31\" tires sit in a healthy highway cruising band (1897 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2338,
+        "rpm70Six": 1613,
+        "rpm70Eight": 1566,
+        "rpm70Ten": 1487,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2436,
+        "rpm70Six": 1681,
+        "rpm70Eight": 1632,
+        "rpm70Ten": 1550,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2512,
+        "rpm70Six": 1734,
+        "rpm70Eight": 1683,
+        "rpm70Ten": 1598,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2596,
+        "rpm70Six": 1791,
+        "rpm70Eight": 1739,
+        "rpm70Ten": 1651,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2695,
+        "rpm70Six": 1859,
+        "rpm70Eight": 1805,
+        "rpm70Ten": 1714,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2831,
+        "rpm70Six": 1953,
+        "rpm70Eight": 1897,
+        "rpm70Ten": 1801,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2975,
+        "rpm70Six": 2053,
+        "rpm70Eight": 1993,
+        "rpm70Ten": 1892,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3112,
+        "rpm70Six": 2147,
+        "rpm70Eight": 2085,
+        "rpm70Ten": 1979,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3461,
+        "rpm70Six": 2388,
+        "rpm70Eight": 2319,
+        "rpm70Ten": 2201,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3704,
+        "rpm70Six": 2556,
+        "rpm70Eight": 2482,
+        "rpm70Ten": 2356,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "31-inch-tires-4-10-gears",
+    "diaIn": 31,
+    "axleRatio": 4.1,
+    "ratioStr": "4.10",
+    "shortLabel": "31\" Tires with 4.10 Gears",
+    "rpm70Direct": 3112,
+    "rpm70SixSpd": 2147,
+    "rpm70EightSpd": 2085,
+    "rpm70TenSpd": 1979,
+    "rpm65EightSpd": 1936,
+    "rpm65TowLock": 2456,
+    "effective31Ratio": 4.1,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.10 gears with 31\" tires sit in a healthy highway cruising band (2085 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2338,
+        "rpm70Six": 1613,
+        "rpm70Eight": 1566,
+        "rpm70Ten": 1487,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2436,
+        "rpm70Six": 1681,
+        "rpm70Eight": 1632,
+        "rpm70Ten": 1550,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2512,
+        "rpm70Six": 1734,
+        "rpm70Eight": 1683,
+        "rpm70Ten": 1598,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2596,
+        "rpm70Six": 1791,
+        "rpm70Eight": 1739,
+        "rpm70Ten": 1651,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2695,
+        "rpm70Six": 1859,
+        "rpm70Eight": 1805,
+        "rpm70Ten": 1714,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2831,
+        "rpm70Six": 1953,
+        "rpm70Eight": 1897,
+        "rpm70Ten": 1801,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2975,
+        "rpm70Six": 2053,
+        "rpm70Eight": 1993,
+        "rpm70Ten": 1892,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3112,
+        "rpm70Six": 2147,
+        "rpm70Eight": 2085,
+        "rpm70Ten": 1979,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3461,
+        "rpm70Six": 2388,
+        "rpm70Eight": 2319,
+        "rpm70Ten": 2201,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3704,
+        "rpm70Six": 2556,
+        "rpm70Eight": 2482,
+        "rpm70Ten": 2356,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "32-inch-tires-3-08-gears",
+    "diaIn": 32,
+    "axleRatio": 3.08,
+    "ratioStr": "3.08",
+    "shortLabel": "32\" Tires with 3.08 Gears",
+    "rpm70Direct": 2265,
+    "rpm70SixSpd": 1563,
+    "rpm70EightSpd": 1517,
+    "rpm70TenSpd": 1440,
+    "rpm65EightSpd": 1409,
+    "rpm65TowLock": 1788,
+    "effective31Ratio": 2.98,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 3.92 is strongly recommended for gas engines or frequent towing. At 1517 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2265,
+        "rpm70Six": 1563,
+        "rpm70Eight": 1517,
+        "rpm70Ten": 1440,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1629,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2434,
+        "rpm70Six": 1679,
+        "rpm70Eight": 1631,
+        "rpm70Ten": 1548,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2515,
+        "rpm70Six": 1735,
+        "rpm70Eight": 1685,
+        "rpm70Ten": 1599,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2610,
+        "rpm70Six": 1801,
+        "rpm70Eight": 1749,
+        "rpm70Ten": 1660,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2743,
+        "rpm70Six": 1892,
+        "rpm70Eight": 1838,
+        "rpm70Ten": 1744,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2882,
+        "rpm70Six": 1989,
+        "rpm70Eight": 1931,
+        "rpm70Ten": 1833,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3015,
+        "rpm70Six": 2080,
+        "rpm70Eight": 2020,
+        "rpm70Ten": 1917,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3353,
+        "rpm70Six": 2314,
+        "rpm70Eight": 2246,
+        "rpm70Ten": 2132,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3588,
+        "rpm70Six": 2476,
+        "rpm70Eight": 2404,
+        "rpm70Ten": 2282,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "32-inch-tires-3-21-gears",
+    "diaIn": 32,
+    "axleRatio": 3.21,
+    "ratioStr": "3.21",
+    "shortLabel": "32\" Tires with 3.21 Gears",
+    "rpm70Direct": 2360,
+    "rpm70SixSpd": 1629,
+    "rpm70EightSpd": 1581,
+    "rpm70TenSpd": 1501,
+    "rpm65EightSpd": 1468,
+    "rpm65TowLock": 1863,
+    "effective31Ratio": 3.11,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 3.92 is strongly recommended for gas engines or frequent towing. At 1581 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2265,
+        "rpm70Six": 1563,
+        "rpm70Eight": 1517,
+        "rpm70Ten": 1440,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1629,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2434,
+        "rpm70Six": 1679,
+        "rpm70Eight": 1631,
+        "rpm70Ten": 1548,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2515,
+        "rpm70Six": 1735,
+        "rpm70Eight": 1685,
+        "rpm70Ten": 1599,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2610,
+        "rpm70Six": 1801,
+        "rpm70Eight": 1749,
+        "rpm70Ten": 1660,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2743,
+        "rpm70Six": 1892,
+        "rpm70Eight": 1838,
+        "rpm70Ten": 1744,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2882,
+        "rpm70Six": 1989,
+        "rpm70Eight": 1931,
+        "rpm70Ten": 1833,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3015,
+        "rpm70Six": 2080,
+        "rpm70Eight": 2020,
+        "rpm70Ten": 1917,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3353,
+        "rpm70Six": 2314,
+        "rpm70Eight": 2246,
+        "rpm70Ten": 2132,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3588,
+        "rpm70Six": 2476,
+        "rpm70Eight": 2404,
+        "rpm70Ten": 2282,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "32-inch-tires-3-42-gears",
+    "diaIn": 32,
+    "axleRatio": 3.42,
+    "ratioStr": "3.42",
+    "shortLabel": "32\" Tires with 3.42 Gears",
+    "rpm70Direct": 2515,
+    "rpm70SixSpd": 1735,
+    "rpm70EightSpd": 1685,
+    "rpm70TenSpd": 1599,
+    "rpm65EightSpd": 1565,
+    "rpm65TowLock": 1985,
+    "effective31Ratio": 3.31,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2265,
+        "rpm70Six": 1563,
+        "rpm70Eight": 1517,
+        "rpm70Ten": 1440,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1629,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2434,
+        "rpm70Six": 1679,
+        "rpm70Eight": 1631,
+        "rpm70Ten": 1548,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2515,
+        "rpm70Six": 1735,
+        "rpm70Eight": 1685,
+        "rpm70Ten": 1599,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2610,
+        "rpm70Six": 1801,
+        "rpm70Eight": 1749,
+        "rpm70Ten": 1660,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2743,
+        "rpm70Six": 1892,
+        "rpm70Eight": 1838,
+        "rpm70Ten": 1744,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2882,
+        "rpm70Six": 1989,
+        "rpm70Eight": 1931,
+        "rpm70Ten": 1833,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3015,
+        "rpm70Six": 2080,
+        "rpm70Eight": 2020,
+        "rpm70Ten": 1917,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3353,
+        "rpm70Six": 2314,
+        "rpm70Eight": 2246,
+        "rpm70Ten": 2132,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3588,
+        "rpm70Six": 2476,
+        "rpm70Eight": 2404,
+        "rpm70Ten": 2282,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "32-inch-tires-3-55-gears",
+    "diaIn": 32,
+    "axleRatio": 3.55,
+    "ratioStr": "3.55",
+    "shortLabel": "32\" Tires with 3.55 Gears",
+    "rpm70Direct": 2610,
+    "rpm70SixSpd": 1801,
+    "rpm70EightSpd": 1749,
+    "rpm70TenSpd": 1660,
+    "rpm65EightSpd": 1624,
+    "rpm65TowLock": 2060,
+    "effective31Ratio": 3.44,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2265,
+        "rpm70Six": 1563,
+        "rpm70Eight": 1517,
+        "rpm70Ten": 1440,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1629,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2434,
+        "rpm70Six": 1679,
+        "rpm70Eight": 1631,
+        "rpm70Ten": 1548,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2515,
+        "rpm70Six": 1735,
+        "rpm70Eight": 1685,
+        "rpm70Ten": 1599,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2610,
+        "rpm70Six": 1801,
+        "rpm70Eight": 1749,
+        "rpm70Ten": 1660,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2743,
+        "rpm70Six": 1892,
+        "rpm70Eight": 1838,
+        "rpm70Ten": 1744,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2882,
+        "rpm70Six": 1989,
+        "rpm70Eight": 1931,
+        "rpm70Ten": 1833,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3015,
+        "rpm70Six": 2080,
+        "rpm70Eight": 2020,
+        "rpm70Ten": 1917,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3353,
+        "rpm70Six": 2314,
+        "rpm70Eight": 2246,
+        "rpm70Ten": 2132,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3588,
+        "rpm70Six": 2476,
+        "rpm70Eight": 2404,
+        "rpm70Ten": 2282,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "32-inch-tires-3-73-gears",
+    "diaIn": 32,
+    "axleRatio": 3.73,
+    "ratioStr": "3.73",
+    "shortLabel": "32\" Tires with 3.73 Gears",
+    "rpm70Direct": 2743,
+    "rpm70SixSpd": 1892,
+    "rpm70EightSpd": 1838,
+    "rpm70TenSpd": 1744,
+    "rpm65EightSpd": 1706,
+    "rpm65TowLock": 2165,
+    "effective31Ratio": 3.61,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2265,
+        "rpm70Six": 1563,
+        "rpm70Eight": 1517,
+        "rpm70Ten": 1440,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1629,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2434,
+        "rpm70Six": 1679,
+        "rpm70Eight": 1631,
+        "rpm70Ten": 1548,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2515,
+        "rpm70Six": 1735,
+        "rpm70Eight": 1685,
+        "rpm70Ten": 1599,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2610,
+        "rpm70Six": 1801,
+        "rpm70Eight": 1749,
+        "rpm70Ten": 1660,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2743,
+        "rpm70Six": 1892,
+        "rpm70Eight": 1838,
+        "rpm70Ten": 1744,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2882,
+        "rpm70Six": 1989,
+        "rpm70Eight": 1931,
+        "rpm70Ten": 1833,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3015,
+        "rpm70Six": 2080,
+        "rpm70Eight": 2020,
+        "rpm70Ten": 1917,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3353,
+        "rpm70Six": 2314,
+        "rpm70Eight": 2246,
+        "rpm70Ten": 2132,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3588,
+        "rpm70Six": 2476,
+        "rpm70Eight": 2404,
+        "rpm70Ten": 2282,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "32-inch-tires-4-10-gears",
+    "diaIn": 32,
+    "axleRatio": 4.1,
+    "ratioStr": "4.10",
+    "shortLabel": "32\" Tires with 4.10 Gears",
+    "rpm70Direct": 3015,
+    "rpm70SixSpd": 2080,
+    "rpm70EightSpd": 2020,
+    "rpm70TenSpd": 1917,
+    "rpm65EightSpd": 1876,
+    "rpm65TowLock": 2379,
+    "effective31Ratio": 3.97,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.10 gears with 32\" tires sit in a healthy highway cruising band (2020 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2265,
+        "rpm70Six": 1563,
+        "rpm70Eight": 1517,
+        "rpm70Ten": 1440,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1629,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2434,
+        "rpm70Six": 1679,
+        "rpm70Eight": 1631,
+        "rpm70Ten": 1548,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2515,
+        "rpm70Six": 1735,
+        "rpm70Eight": 1685,
+        "rpm70Ten": 1599,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2610,
+        "rpm70Six": 1801,
+        "rpm70Eight": 1749,
+        "rpm70Ten": 1660,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2743,
+        "rpm70Six": 1892,
+        "rpm70Eight": 1838,
+        "rpm70Ten": 1744,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2882,
+        "rpm70Six": 1989,
+        "rpm70Eight": 1931,
+        "rpm70Ten": 1833,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 3015,
+        "rpm70Six": 2080,
+        "rpm70Eight": 2020,
+        "rpm70Ten": 1917,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3353,
+        "rpm70Six": 2314,
+        "rpm70Eight": 2246,
+        "rpm70Ten": 2132,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3588,
+        "rpm70Six": 2476,
+        "rpm70Eight": 2404,
+        "rpm70Ten": 2282,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "33-inch-tires-3-08-gears",
+    "diaIn": 33,
+    "axleRatio": 3.08,
+    "ratioStr": "3.08",
+    "shortLabel": "33\" Tires with 3.08 Gears",
+    "rpm70Direct": 2196,
+    "rpm70SixSpd": 1515,
+    "rpm70EightSpd": 1471,
+    "rpm70TenSpd": 1397,
+    "rpm65EightSpd": 1366,
+    "rpm65TowLock": 1733,
+    "effective31Ratio": 2.89,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.10 is strongly recommended for gas engines or frequent towing. At 1471 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "33-inch-tires-3-21-gears",
+    "diaIn": 33,
+    "axleRatio": 3.21,
+    "ratioStr": "3.21",
+    "shortLabel": "33\" Tires with 3.21 Gears",
+    "rpm70Direct": 2289,
+    "rpm70SixSpd": 1579,
+    "rpm70EightSpd": 1533,
+    "rpm70TenSpd": 1456,
+    "rpm65EightSpd": 1424,
+    "rpm65TowLock": 1806,
+    "effective31Ratio": 3.02,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.10 is strongly recommended for gas engines or frequent towing. At 1533 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "33-inch-tires-3-31-gears",
+    "diaIn": 33,
+    "axleRatio": 3.31,
+    "ratioStr": "3.31",
+    "shortLabel": "33\" Tires with 3.31 Gears",
+    "rpm70Direct": 2360,
+    "rpm70SixSpd": 1628,
+    "rpm70EightSpd": 1581,
+    "rpm70TenSpd": 1501,
+    "rpm65EightSpd": 1468,
+    "rpm65TowLock": 1863,
+    "effective31Ratio": 3.11,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.10 is strongly recommended for gas engines or frequent towing. At 1581 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "33-inch-tires-3-55-gears",
+    "diaIn": 33,
+    "axleRatio": 3.55,
+    "ratioStr": "3.55",
+    "shortLabel": "33\" Tires with 3.55 Gears",
+    "rpm70Direct": 2531,
+    "rpm70SixSpd": 1747,
+    "rpm70EightSpd": 1696,
+    "rpm70TenSpd": 1610,
+    "rpm65EightSpd": 1575,
+    "rpm65TowLock": 1998,
+    "effective31Ratio": 3.33,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "33-inch-tires-3-73-gears",
+    "diaIn": 33,
+    "axleRatio": 3.73,
+    "ratioStr": "3.73",
+    "shortLabel": "33\" Tires with 3.73 Gears",
+    "rpm70Direct": 2660,
+    "rpm70SixSpd": 1835,
+    "rpm70EightSpd": 1782,
+    "rpm70TenSpd": 1691,
+    "rpm65EightSpd": 1655,
+    "rpm65TowLock": 2099,
+    "effective31Ratio": 3.5,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "33-inch-tires-3-92-gears",
+    "diaIn": 33,
+    "axleRatio": 3.92,
+    "ratioStr": "3.92",
+    "shortLabel": "33\" Tires with 3.92 Gears",
+    "rpm70Direct": 2795,
+    "rpm70SixSpd": 1929,
+    "rpm70EightSpd": 1873,
+    "rpm70TenSpd": 1778,
+    "rpm65EightSpd": 1739,
+    "rpm65TowLock": 2206,
+    "effective31Ratio": 3.68,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 3.92 gears with 33\" tires sit in a healthy highway cruising band (1873 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "33-inch-tires-4-10-gears",
+    "diaIn": 33,
+    "axleRatio": 4.1,
+    "ratioStr": "4.10",
+    "shortLabel": "33\" Tires with 4.10 Gears",
+    "rpm70Direct": 2923,
+    "rpm70SixSpd": 2017,
+    "rpm70EightSpd": 1959,
+    "rpm70TenSpd": 1859,
+    "rpm65EightSpd": 1819,
+    "rpm65TowLock": 2307,
+    "effective31Ratio": 3.85,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.10 gears with 33\" tires sit in a healthy highway cruising band (1959 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "33-inch-tires-4-56-gears",
+    "diaIn": 33,
+    "axleRatio": 4.56,
+    "ratioStr": "4.56",
+    "shortLabel": "33\" Tires with 4.56 Gears",
+    "rpm70Direct": 3251,
+    "rpm70SixSpd": 2243,
+    "rpm70EightSpd": 2178,
+    "rpm70TenSpd": 2068,
+    "rpm65EightSpd": 2023,
+    "rpm65TowLock": 2566,
+    "effective31Ratio": 4.28,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.56 gears with 33\" tires sit in a healthy highway cruising band (2178 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2196,
+        "rpm70Six": 1515,
+        "rpm70Eight": 1471,
+        "rpm70Ten": 1397,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2289,
+        "rpm70Six": 1579,
+        "rpm70Eight": 1533,
+        "rpm70Ten": 1456,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2360,
+        "rpm70Six": 1628,
+        "rpm70Eight": 1581,
+        "rpm70Ten": 1501,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2439,
+        "rpm70Six": 1683,
+        "rpm70Eight": 1634,
+        "rpm70Ten": 1551,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2531,
+        "rpm70Six": 1747,
+        "rpm70Eight": 1696,
+        "rpm70Ten": 1610,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2660,
+        "rpm70Six": 1835,
+        "rpm70Eight": 1782,
+        "rpm70Ten": 1691,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2795,
+        "rpm70Six": 1929,
+        "rpm70Eight": 1873,
+        "rpm70Ten": 1778,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2923,
+        "rpm70Six": 2017,
+        "rpm70Eight": 1959,
+        "rpm70Ten": 1859,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3251,
+        "rpm70Six": 2243,
+        "rpm70Eight": 2178,
+        "rpm70Ten": 2068,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3480,
+        "rpm70Six": 2401,
+        "rpm70Eight": 2331,
+        "rpm70Ten": 2213,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "34-inch-tires-3-31-gears",
+    "diaIn": 34,
+    "axleRatio": 3.31,
+    "ratioStr": "3.31",
+    "shortLabel": "34\" Tires with 3.31 Gears",
+    "rpm70Direct": 2291,
+    "rpm70SixSpd": 1581,
+    "rpm70EightSpd": 1535,
+    "rpm70TenSpd": 1457,
+    "rpm65EightSpd": 1425,
+    "rpm65TowLock": 1808,
+    "effective31Ratio": 3.02,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.10 is strongly recommended for gas engines or frequent towing. At 1535 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2131,
+        "rpm70Six": 1471,
+        "rpm70Eight": 1428,
+        "rpm70Ten": 1356,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2221,
+        "rpm70Six": 1533,
+        "rpm70Eight": 1488,
+        "rpm70Ten": 1413,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2291,
+        "rpm70Six": 1581,
+        "rpm70Eight": 1535,
+        "rpm70Ten": 1457,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2367,
+        "rpm70Six": 1633,
+        "rpm70Eight": 1586,
+        "rpm70Ten": 1505,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2457,
+        "rpm70Six": 1695,
+        "rpm70Eight": 1646,
+        "rpm70Ten": 1562,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2581,
+        "rpm70Six": 1781,
+        "rpm70Eight": 1729,
+        "rpm70Ten": 1642,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2713,
+        "rpm70Six": 1872,
+        "rpm70Eight": 1818,
+        "rpm70Ten": 1725,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2837,
+        "rpm70Six": 1958,
+        "rpm70Eight": 1901,
+        "rpm70Ten": 1805,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3156,
+        "rpm70Six": 2177,
+        "rpm70Eight": 2114,
+        "rpm70Ten": 2007,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3377,
+        "rpm70Six": 2330,
+        "rpm70Eight": 2263,
+        "rpm70Ten": 2148,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "34-inch-tires-3-42-gears",
+    "diaIn": 34,
+    "axleRatio": 3.42,
+    "ratioStr": "3.42",
+    "shortLabel": "34\" Tires with 3.42 Gears",
+    "rpm70Direct": 2367,
+    "rpm70SixSpd": 1633,
+    "rpm70EightSpd": 1586,
+    "rpm70TenSpd": 1505,
+    "rpm65EightSpd": 1472,
+    "rpm65TowLock": 1868,
+    "effective31Ratio": 3.12,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.10 is strongly recommended for gas engines or frequent towing. At 1586 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2131,
+        "rpm70Six": 1471,
+        "rpm70Eight": 1428,
+        "rpm70Ten": 1356,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2221,
+        "rpm70Six": 1533,
+        "rpm70Eight": 1488,
+        "rpm70Ten": 1413,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2291,
+        "rpm70Six": 1581,
+        "rpm70Eight": 1535,
+        "rpm70Ten": 1457,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2367,
+        "rpm70Six": 1633,
+        "rpm70Eight": 1586,
+        "rpm70Ten": 1505,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2457,
+        "rpm70Six": 1695,
+        "rpm70Eight": 1646,
+        "rpm70Ten": 1562,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2581,
+        "rpm70Six": 1781,
+        "rpm70Eight": 1729,
+        "rpm70Ten": 1642,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2713,
+        "rpm70Six": 1872,
+        "rpm70Eight": 1818,
+        "rpm70Ten": 1725,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2837,
+        "rpm70Six": 1958,
+        "rpm70Eight": 1901,
+        "rpm70Ten": 1805,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3156,
+        "rpm70Six": 2177,
+        "rpm70Eight": 2114,
+        "rpm70Ten": 2007,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3377,
+        "rpm70Six": 2330,
+        "rpm70Eight": 2263,
+        "rpm70Ten": 2148,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "34-inch-tires-3-55-gears",
+    "diaIn": 34,
+    "axleRatio": 3.55,
+    "ratioStr": "3.55",
+    "shortLabel": "34\" Tires with 3.55 Gears",
+    "rpm70Direct": 2457,
+    "rpm70SixSpd": 1695,
+    "rpm70EightSpd": 1646,
+    "rpm70TenSpd": 1562,
+    "rpm65EightSpd": 1528,
+    "rpm65TowLock": 1939,
+    "effective31Ratio": 3.24,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.10 is strongly recommended for gas engines or frequent towing. At 1646 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2131,
+        "rpm70Six": 1471,
+        "rpm70Eight": 1428,
+        "rpm70Ten": 1356,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2221,
+        "rpm70Six": 1533,
+        "rpm70Eight": 1488,
+        "rpm70Ten": 1413,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2291,
+        "rpm70Six": 1581,
+        "rpm70Eight": 1535,
+        "rpm70Ten": 1457,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2367,
+        "rpm70Six": 1633,
+        "rpm70Eight": 1586,
+        "rpm70Ten": 1505,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2457,
+        "rpm70Six": 1695,
+        "rpm70Eight": 1646,
+        "rpm70Ten": 1562,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2581,
+        "rpm70Six": 1781,
+        "rpm70Eight": 1729,
+        "rpm70Ten": 1642,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2713,
+        "rpm70Six": 1872,
+        "rpm70Eight": 1818,
+        "rpm70Ten": 1725,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2837,
+        "rpm70Six": 1958,
+        "rpm70Eight": 1901,
+        "rpm70Ten": 1805,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3156,
+        "rpm70Six": 2177,
+        "rpm70Eight": 2114,
+        "rpm70Ten": 2007,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3377,
+        "rpm70Six": 2330,
+        "rpm70Eight": 2263,
+        "rpm70Ten": 2148,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "34-inch-tires-3-73-gears",
+    "diaIn": 34,
+    "axleRatio": 3.73,
+    "ratioStr": "3.73",
+    "shortLabel": "34\" Tires with 3.73 Gears",
+    "rpm70Direct": 2581,
+    "rpm70SixSpd": 1781,
+    "rpm70EightSpd": 1729,
+    "rpm70TenSpd": 1642,
+    "rpm65EightSpd": 1606,
+    "rpm65TowLock": 2037,
+    "effective31Ratio": 3.4,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2131,
+        "rpm70Six": 1471,
+        "rpm70Eight": 1428,
+        "rpm70Ten": 1356,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2221,
+        "rpm70Six": 1533,
+        "rpm70Eight": 1488,
+        "rpm70Ten": 1413,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2291,
+        "rpm70Six": 1581,
+        "rpm70Eight": 1535,
+        "rpm70Ten": 1457,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2367,
+        "rpm70Six": 1633,
+        "rpm70Eight": 1586,
+        "rpm70Ten": 1505,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2457,
+        "rpm70Six": 1695,
+        "rpm70Eight": 1646,
+        "rpm70Ten": 1562,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2581,
+        "rpm70Six": 1781,
+        "rpm70Eight": 1729,
+        "rpm70Ten": 1642,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2713,
+        "rpm70Six": 1872,
+        "rpm70Eight": 1818,
+        "rpm70Ten": 1725,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2837,
+        "rpm70Six": 1958,
+        "rpm70Eight": 1901,
+        "rpm70Ten": 1805,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3156,
+        "rpm70Six": 2177,
+        "rpm70Eight": 2114,
+        "rpm70Ten": 2007,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3377,
+        "rpm70Six": 2330,
+        "rpm70Eight": 2263,
+        "rpm70Ten": 2148,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "34-inch-tires-4-10-gears",
+    "diaIn": 34,
+    "axleRatio": 4.1,
+    "ratioStr": "4.10",
+    "shortLabel": "34\" Tires with 4.10 Gears",
+    "rpm70Direct": 2837,
+    "rpm70SixSpd": 1958,
+    "rpm70EightSpd": 1901,
+    "rpm70TenSpd": 1805,
+    "rpm65EightSpd": 1765,
+    "rpm65TowLock": 2240,
+    "effective31Ratio": 3.74,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.10 gears with 34\" tires sit in a healthy highway cruising band (1901 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2131,
+        "rpm70Six": 1471,
+        "rpm70Eight": 1428,
+        "rpm70Ten": 1356,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2221,
+        "rpm70Six": 1533,
+        "rpm70Eight": 1488,
+        "rpm70Ten": 1413,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2291,
+        "rpm70Six": 1581,
+        "rpm70Eight": 1535,
+        "rpm70Ten": 1457,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2367,
+        "rpm70Six": 1633,
+        "rpm70Eight": 1586,
+        "rpm70Ten": 1505,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2457,
+        "rpm70Six": 1695,
+        "rpm70Eight": 1646,
+        "rpm70Ten": 1562,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2581,
+        "rpm70Six": 1781,
+        "rpm70Eight": 1729,
+        "rpm70Ten": 1642,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2713,
+        "rpm70Six": 1872,
+        "rpm70Eight": 1818,
+        "rpm70Ten": 1725,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2837,
+        "rpm70Six": 1958,
+        "rpm70Eight": 1901,
+        "rpm70Ten": 1805,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3156,
+        "rpm70Six": 2177,
+        "rpm70Eight": 2114,
+        "rpm70Ten": 2007,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3377,
+        "rpm70Six": 2330,
+        "rpm70Eight": 2263,
+        "rpm70Ten": 2148,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "34-inch-tires-4-56-gears",
+    "diaIn": 34,
+    "axleRatio": 4.56,
+    "ratioStr": "4.56",
+    "shortLabel": "34\" Tires with 4.56 Gears",
+    "rpm70Direct": 3156,
+    "rpm70SixSpd": 2177,
+    "rpm70EightSpd": 2114,
+    "rpm70TenSpd": 2007,
+    "rpm65EightSpd": 1963,
+    "rpm65TowLock": 2491,
+    "effective31Ratio": 4.16,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.56 gears with 34\" tires sit in a healthy highway cruising band (2114 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2131,
+        "rpm70Six": 1471,
+        "rpm70Eight": 1428,
+        "rpm70Ten": 1356,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2221,
+        "rpm70Six": 1533,
+        "rpm70Eight": 1488,
+        "rpm70Ten": 1413,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2291,
+        "rpm70Six": 1581,
+        "rpm70Eight": 1535,
+        "rpm70Ten": 1457,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2367,
+        "rpm70Six": 1633,
+        "rpm70Eight": 1586,
+        "rpm70Ten": 1505,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2457,
+        "rpm70Six": 1695,
+        "rpm70Eight": 1646,
+        "rpm70Ten": 1562,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2581,
+        "rpm70Six": 1781,
+        "rpm70Eight": 1729,
+        "rpm70Ten": 1642,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2713,
+        "rpm70Six": 1872,
+        "rpm70Eight": 1818,
+        "rpm70Ten": 1725,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2837,
+        "rpm70Six": 1958,
+        "rpm70Eight": 1901,
+        "rpm70Ten": 1805,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3156,
+        "rpm70Six": 2177,
+        "rpm70Eight": 2114,
+        "rpm70Ten": 2007,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3377,
+        "rpm70Six": 2330,
+        "rpm70Eight": 2263,
+        "rpm70Ten": 2148,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "35-inch-tires-3-21-gears",
+    "diaIn": 35,
+    "axleRatio": 3.21,
+    "ratioStr": "3.21",
+    "shortLabel": "35\" Tires with 3.21 Gears",
+    "rpm70Direct": 2158,
+    "rpm70SixSpd": 1489,
+    "rpm70EightSpd": 1446,
+    "rpm70TenSpd": 1372,
+    "rpm65EightSpd": 1343,
+    "rpm65TowLock": 1703,
+    "effective31Ratio": 2.84,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.56 is strongly recommended for gas engines or frequent towing. At 1446 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "35-inch-tires-3-31-gears",
+    "diaIn": 35,
+    "axleRatio": 3.31,
+    "ratioStr": "3.31",
+    "shortLabel": "35\" Tires with 3.31 Gears",
+    "rpm70Direct": 2225,
+    "rpm70SixSpd": 1535,
+    "rpm70EightSpd": 1491,
+    "rpm70TenSpd": 1415,
+    "rpm65EightSpd": 1384,
+    "rpm65TowLock": 1756,
+    "effective31Ratio": 2.93,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.56 is strongly recommended for gas engines or frequent towing. At 1491 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "35-inch-tires-3-55-gears",
+    "diaIn": 35,
+    "axleRatio": 3.55,
+    "ratioStr": "3.55",
+    "shortLabel": "35\" Tires with 3.55 Gears",
+    "rpm70Direct": 2387,
+    "rpm70SixSpd": 1647,
+    "rpm70EightSpd": 1599,
+    "rpm70TenSpd": 1518,
+    "rpm65EightSpd": 1485,
+    "rpm65TowLock": 1884,
+    "effective31Ratio": 3.14,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.56 is strongly recommended for gas engines or frequent towing. At 1599 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "35-inch-tires-3-73-gears",
+    "diaIn": 35,
+    "axleRatio": 3.73,
+    "ratioStr": "3.73",
+    "shortLabel": "35\" Tires with 3.73 Gears",
+    "rpm70Direct": 2508,
+    "rpm70SixSpd": 1730,
+    "rpm70EightSpd": 1680,
+    "rpm70TenSpd": 1595,
+    "rpm65EightSpd": 1560,
+    "rpm65TowLock": 1979,
+    "effective31Ratio": 3.3,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "35-inch-tires-3-92-gears",
+    "diaIn": 35,
+    "axleRatio": 3.92,
+    "ratioStr": "3.92",
+    "shortLabel": "35\" Tires with 3.92 Gears",
+    "rpm70Direct": 2635,
+    "rpm70SixSpd": 1818,
+    "rpm70EightSpd": 1766,
+    "rpm70TenSpd": 1676,
+    "rpm65EightSpd": 1640,
+    "rpm65TowLock": 2080,
+    "effective31Ratio": 3.47,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "35-inch-tires-4-10-gears",
+    "diaIn": 35,
+    "axleRatio": 4.1,
+    "ratioStr": "4.10",
+    "shortLabel": "35\" Tires with 4.10 Gears",
+    "rpm70Direct": 2756,
+    "rpm70SixSpd": 1902,
+    "rpm70EightSpd": 1847,
+    "rpm70TenSpd": 1753,
+    "rpm65EightSpd": 1715,
+    "rpm65TowLock": 2176,
+    "effective31Ratio": 3.63,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "35-inch-tires-4-56-gears",
+    "diaIn": 35,
+    "axleRatio": 4.56,
+    "ratioStr": "4.56",
+    "shortLabel": "35\" Tires with 4.56 Gears",
+    "rpm70Direct": 3066,
+    "rpm70SixSpd": 2115,
+    "rpm70EightSpd": 2054,
+    "rpm70TenSpd": 1950,
+    "rpm65EightSpd": 1907,
+    "rpm65TowLock": 2420,
+    "effective31Ratio": 4.04,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.56 gears with 35\" tires sit in a healthy highway cruising band (2054 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "35-inch-tires-4-88-gears",
+    "diaIn": 35,
+    "axleRatio": 4.88,
+    "ratioStr": "4.88",
+    "shortLabel": "35\" Tires with 4.88 Gears",
+    "rpm70Direct": 3281,
+    "rpm70SixSpd": 2264,
+    "rpm70EightSpd": 2198,
+    "rpm70TenSpd": 2087,
+    "rpm65EightSpd": 2041,
+    "rpm65TowLock": 2589,
+    "effective31Ratio": 4.32,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.88 gears with 35\" tires sit in a healthy highway cruising band (2198 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 2071,
+        "rpm70Six": 1429,
+        "rpm70Eight": 1387,
+        "rpm70Ten": 1317,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2158,
+        "rpm70Six": 1489,
+        "rpm70Eight": 1446,
+        "rpm70Ten": 1372,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2225,
+        "rpm70Six": 1535,
+        "rpm70Eight": 1491,
+        "rpm70Ten": 1415,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2299,
+        "rpm70Six": 1586,
+        "rpm70Eight": 1540,
+        "rpm70Ten": 1462,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2387,
+        "rpm70Six": 1647,
+        "rpm70Eight": 1599,
+        "rpm70Ten": 1518,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2508,
+        "rpm70Six": 1730,
+        "rpm70Eight": 1680,
+        "rpm70Ten": 1595,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2635,
+        "rpm70Six": 1818,
+        "rpm70Eight": 1766,
+        "rpm70Ten": 1676,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2756,
+        "rpm70Six": 1902,
+        "rpm70Eight": 1847,
+        "rpm70Ten": 1753,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 3066,
+        "rpm70Six": 2115,
+        "rpm70Eight": 2054,
+        "rpm70Ten": 1950,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3281,
+        "rpm70Six": 2264,
+        "rpm70Eight": 2198,
+        "rpm70Ten": 2087,
+        "isCurrent": true
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "37-inch-tires-3-55-gears",
+    "diaIn": 37,
+    "axleRatio": 3.55,
+    "ratioStr": "3.55",
+    "shortLabel": "37\" Tires with 3.55 Gears",
+    "rpm70Direct": 2258,
+    "rpm70SixSpd": 1558,
+    "rpm70EightSpd": 1513,
+    "rpm70TenSpd": 1436,
+    "rpm65EightSpd": 1405,
+    "rpm65TowLock": 1782,
+    "effective31Ratio": 2.97,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.56 is strongly recommended for gas engines or frequent towing. At 1513 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 1959,
+        "rpm70Six": 1351,
+        "rpm70Eight": 1312,
+        "rpm70Ten": 1246,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2041,
+        "rpm70Six": 1409,
+        "rpm70Eight": 1368,
+        "rpm70Ten": 1298,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2105,
+        "rpm70Six": 1452,
+        "rpm70Eight": 1410,
+        "rpm70Ten": 1339,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2175,
+        "rpm70Six": 1501,
+        "rpm70Eight": 1457,
+        "rpm70Ten": 1383,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2258,
+        "rpm70Six": 1558,
+        "rpm70Eight": 1513,
+        "rpm70Ten": 1436,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2372,
+        "rpm70Six": 1637,
+        "rpm70Eight": 1589,
+        "rpm70Ten": 1509,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2493,
+        "rpm70Six": 1720,
+        "rpm70Eight": 1670,
+        "rpm70Ten": 1585,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2607,
+        "rpm70Six": 1799,
+        "rpm70Eight": 1747,
+        "rpm70Ten": 1658,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 2900,
+        "rpm70Six": 2001,
+        "rpm70Eight": 1943,
+        "rpm70Ten": 1844,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3103,
+        "rpm70Six": 2141,
+        "rpm70Eight": 2079,
+        "rpm70Ten": 1974,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "37-inch-tires-3-73-gears",
+    "diaIn": 37,
+    "axleRatio": 3.73,
+    "ratioStr": "3.73",
+    "shortLabel": "37\" Tires with 3.73 Gears",
+    "rpm70Direct": 2372,
+    "rpm70SixSpd": 1637,
+    "rpm70EightSpd": 1589,
+    "rpm70TenSpd": 1509,
+    "rpm65EightSpd": 1476,
+    "rpm65TowLock": 1872,
+    "effective31Ratio": 3.13,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.56 is strongly recommended for gas engines or frequent towing. At 1589 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 1959,
+        "rpm70Six": 1351,
+        "rpm70Eight": 1312,
+        "rpm70Ten": 1246,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2041,
+        "rpm70Six": 1409,
+        "rpm70Eight": 1368,
+        "rpm70Ten": 1298,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2105,
+        "rpm70Six": 1452,
+        "rpm70Eight": 1410,
+        "rpm70Ten": 1339,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2175,
+        "rpm70Six": 1501,
+        "rpm70Eight": 1457,
+        "rpm70Ten": 1383,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2258,
+        "rpm70Six": 1558,
+        "rpm70Eight": 1513,
+        "rpm70Ten": 1436,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2372,
+        "rpm70Six": 1637,
+        "rpm70Eight": 1589,
+        "rpm70Ten": 1509,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2493,
+        "rpm70Six": 1720,
+        "rpm70Eight": 1670,
+        "rpm70Ten": 1585,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2607,
+        "rpm70Six": 1799,
+        "rpm70Eight": 1747,
+        "rpm70Ten": 1658,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 2900,
+        "rpm70Six": 2001,
+        "rpm70Eight": 1943,
+        "rpm70Ten": 1844,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3103,
+        "rpm70Six": 2141,
+        "rpm70Eight": 2079,
+        "rpm70Ten": 1974,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "37-inch-tires-3-92-gears",
+    "diaIn": 37,
+    "axleRatio": 3.92,
+    "ratioStr": "3.92",
+    "shortLabel": "37\" Tires with 3.92 Gears",
+    "rpm70Direct": 2493,
+    "rpm70SixSpd": 1720,
+    "rpm70EightSpd": 1670,
+    "rpm70TenSpd": 1585,
+    "rpm65EightSpd": 1551,
+    "rpm65TowLock": 1968,
+    "effective31Ratio": 3.28,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.56 is strongly recommended for gas engines or frequent towing. At 1670 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 1959,
+        "rpm70Six": 1351,
+        "rpm70Eight": 1312,
+        "rpm70Ten": 1246,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2041,
+        "rpm70Six": 1409,
+        "rpm70Eight": 1368,
+        "rpm70Ten": 1298,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2105,
+        "rpm70Six": 1452,
+        "rpm70Eight": 1410,
+        "rpm70Ten": 1339,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2175,
+        "rpm70Six": 1501,
+        "rpm70Eight": 1457,
+        "rpm70Ten": 1383,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2258,
+        "rpm70Six": 1558,
+        "rpm70Eight": 1513,
+        "rpm70Ten": 1436,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2372,
+        "rpm70Six": 1637,
+        "rpm70Eight": 1589,
+        "rpm70Ten": 1509,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2493,
+        "rpm70Six": 1720,
+        "rpm70Eight": 1670,
+        "rpm70Ten": 1585,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2607,
+        "rpm70Six": 1799,
+        "rpm70Eight": 1747,
+        "rpm70Ten": 1658,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 2900,
+        "rpm70Six": 2001,
+        "rpm70Eight": 1943,
+        "rpm70Ten": 1844,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3103,
+        "rpm70Six": 2141,
+        "rpm70Eight": 2079,
+        "rpm70Ten": 1974,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "37-inch-tires-4-10-gears",
+    "diaIn": 37,
+    "axleRatio": 4.1,
+    "ratioStr": "4.10",
+    "shortLabel": "37\" Tires with 4.10 Gears",
+    "rpm70Direct": 2607,
+    "rpm70SixSpd": 1799,
+    "rpm70EightSpd": 1747,
+    "rpm70TenSpd": 1658,
+    "rpm65EightSpd": 1622,
+    "rpm65TowLock": 2058,
+    "effective31Ratio": 3.44,
+    "verdict": "Highway Economy / Diesel Cruise Band",
+    "verdictBadge": "ok",
+    "regearRec": "Ideal for high-torque turbo-diesels (Duramax, Power Stroke, Cummins) and flat interstate cruising. Gas V6/V8 trucks towing over 6,000 lbs should lock out top overdrive or step up one gear set.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 1959,
+        "rpm70Six": 1351,
+        "rpm70Eight": 1312,
+        "rpm70Ten": 1246,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2041,
+        "rpm70Six": 1409,
+        "rpm70Eight": 1368,
+        "rpm70Ten": 1298,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2105,
+        "rpm70Six": 1452,
+        "rpm70Eight": 1410,
+        "rpm70Ten": 1339,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2175,
+        "rpm70Six": 1501,
+        "rpm70Eight": 1457,
+        "rpm70Ten": 1383,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2258,
+        "rpm70Six": 1558,
+        "rpm70Eight": 1513,
+        "rpm70Ten": 1436,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2372,
+        "rpm70Six": 1637,
+        "rpm70Eight": 1589,
+        "rpm70Ten": 1509,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2493,
+        "rpm70Six": 1720,
+        "rpm70Eight": 1670,
+        "rpm70Ten": 1585,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2607,
+        "rpm70Six": 1799,
+        "rpm70Eight": 1747,
+        "rpm70Ten": 1658,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 2900,
+        "rpm70Six": 2001,
+        "rpm70Eight": 1943,
+        "rpm70Ten": 1844,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3103,
+        "rpm70Six": 2141,
+        "rpm70Eight": 2079,
+        "rpm70Ten": 1974,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "37-inch-tires-4-56-gears",
+    "diaIn": 37,
+    "axleRatio": 4.56,
+    "ratioStr": "4.56",
+    "shortLabel": "37\" Tires with 4.56 Gears",
+    "rpm70Direct": 2900,
+    "rpm70SixSpd": 2001,
+    "rpm70EightSpd": 1943,
+    "rpm70TenSpd": 1844,
+    "rpm65EightSpd": 1804,
+    "rpm65TowLock": 2289,
+    "effective31Ratio": 3.82,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.56 gears with 37\" tires sit in a healthy highway cruising band (1943 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 1959,
+        "rpm70Six": 1351,
+        "rpm70Eight": 1312,
+        "rpm70Ten": 1246,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2041,
+        "rpm70Six": 1409,
+        "rpm70Eight": 1368,
+        "rpm70Ten": 1298,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2105,
+        "rpm70Six": 1452,
+        "rpm70Eight": 1410,
+        "rpm70Ten": 1339,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2175,
+        "rpm70Six": 1501,
+        "rpm70Eight": 1457,
+        "rpm70Ten": 1383,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2258,
+        "rpm70Six": 1558,
+        "rpm70Eight": 1513,
+        "rpm70Ten": 1436,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2372,
+        "rpm70Six": 1637,
+        "rpm70Eight": 1589,
+        "rpm70Ten": 1509,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2493,
+        "rpm70Six": 1720,
+        "rpm70Eight": 1670,
+        "rpm70Ten": 1585,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2607,
+        "rpm70Six": 1799,
+        "rpm70Eight": 1747,
+        "rpm70Ten": 1658,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 2900,
+        "rpm70Six": 2001,
+        "rpm70Eight": 1943,
+        "rpm70Ten": 1844,
+        "isCurrent": true
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3103,
+        "rpm70Six": 2141,
+        "rpm70Eight": 2079,
+        "rpm70Ten": 1974,
+        "isCurrent": false
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "37-inch-tires-4-88-gears",
+    "diaIn": 37,
+    "axleRatio": 4.88,
+    "ratioStr": "4.88",
+    "shortLabel": "37\" Tires with 4.88 Gears",
+    "rpm70Direct": 3103,
+    "rpm70SixSpd": 2141,
+    "rpm70EightSpd": 2079,
+    "rpm70TenSpd": 1974,
+    "rpm65EightSpd": 1931,
+    "rpm65TowLock": 2449,
+    "effective31Ratio": 4.09,
+    "verdict": "Balanced Daily & Light Towing Sweet Spot",
+    "verdictBadge": "ok",
+    "regearRec": "No immediate re-gear needed for daily driving. 4.88 gears with 37\" tires sit in a healthy highway cruising band (2079 engine revs/min at 70 MPH in 8-speed overdrive).",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 1959,
+        "rpm70Six": 1351,
+        "rpm70Eight": 1312,
+        "rpm70Ten": 1246,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2041,
+        "rpm70Six": 1409,
+        "rpm70Eight": 1368,
+        "rpm70Ten": 1298,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2105,
+        "rpm70Six": 1452,
+        "rpm70Eight": 1410,
+        "rpm70Ten": 1339,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2175,
+        "rpm70Six": 1501,
+        "rpm70Eight": 1457,
+        "rpm70Ten": 1383,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2258,
+        "rpm70Six": 1558,
+        "rpm70Eight": 1513,
+        "rpm70Ten": 1436,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2372,
+        "rpm70Six": 1637,
+        "rpm70Eight": 1589,
+        "rpm70Ten": 1509,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2493,
+        "rpm70Six": 1720,
+        "rpm70Eight": 1670,
+        "rpm70Ten": 1585,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2607,
+        "rpm70Six": 1799,
+        "rpm70Eight": 1747,
+        "rpm70Ten": 1658,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 2900,
+        "rpm70Six": 2001,
+        "rpm70Eight": 1943,
+        "rpm70Ten": 1844,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3103,
+        "rpm70Six": 2141,
+        "rpm70Eight": 2079,
+        "rpm70Ten": 1974,
+        "isCurrent": true
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "37-inch-tires-3-42-gears",
+    "diaIn": 37,
+    "axleRatio": 3.42,
+    "ratioStr": "3.42",
+    "shortLabel": "37\" Tires with 3.42 Gears",
+    "rpm70Direct": 2175,
+    "rpm70SixSpd": 1501,
+    "rpm70EightSpd": 1457,
+    "rpm70TenSpd": 1383,
+    "rpm65EightSpd": 1353,
+    "rpm65TowLock": 1717,
+    "effective31Ratio": 2.87,
+    "verdict": "Under-Geared (Gear Hunting & Tow Heat Risk)",
+    "verdictBadge": "warn",
+    "regearRec": "Re-gearing to 4.56 is strongly recommended for gas engines or frequent towing. At 1457 revs/min in overdrive at 70 MPH, transmissions hunt constantly between top gears on modest grades.",
+    "comparisonMatrix": [
+      {
+        "ratio": "3.08",
+        "rpm70Direct": 1959,
+        "rpm70Six": 1351,
+        "rpm70Eight": 1312,
+        "rpm70Ten": 1246,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.21",
+        "rpm70Direct": 2041,
+        "rpm70Six": 1409,
+        "rpm70Eight": 1368,
+        "rpm70Ten": 1298,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.31",
+        "rpm70Direct": 2105,
+        "rpm70Six": 1452,
+        "rpm70Eight": 1410,
+        "rpm70Ten": 1339,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.42",
+        "rpm70Direct": 2175,
+        "rpm70Six": 1501,
+        "rpm70Eight": 1457,
+        "rpm70Ten": 1383,
+        "isCurrent": true
+      },
+      {
+        "ratio": "3.55",
+        "rpm70Direct": 2258,
+        "rpm70Six": 1558,
+        "rpm70Eight": 1513,
+        "rpm70Ten": 1436,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.73",
+        "rpm70Direct": 2372,
+        "rpm70Six": 1637,
+        "rpm70Eight": 1589,
+        "rpm70Ten": 1509,
+        "isCurrent": false
+      },
+      {
+        "ratio": "3.92",
+        "rpm70Direct": 2493,
+        "rpm70Six": 1720,
+        "rpm70Eight": 1670,
+        "rpm70Ten": 1585,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.10",
+        "rpm70Direct": 2607,
+        "rpm70Six": 1799,
+        "rpm70Eight": 1747,
+        "rpm70Ten": 1658,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.56",
+        "rpm70Direct": 2900,
+        "rpm70Six": 2001,
+        "rpm70Eight": 1943,
+        "rpm70Ten": 1844,
+        "isCurrent": false
+      },
+      {
+        "ratio": "4.88",
+        "rpm70Direct": 3103,
+        "rpm70Six": 2141,
+        "rpm70Eight": 2079,
+        "rpm70Ten": 1974,
+        "isCurrent": false
+      }
+    ]
+  }
+]

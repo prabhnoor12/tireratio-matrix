@@ -1,0 +1,1754 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>TireRatioMatrix — Tire Size, Speedometer Error &amp; Effective Axle Gear Ratio Calculator</title>
+  <meta name="description" content="Compare 120 truck &amp; SUV tire upgrades, 80 vehicle max-fitment specs, 56 ST trailer tire Load Range C–H load tables, and 40 tire-to-gear ratio charts with live SVG blueprints.">
+  <meta name="application-name" content="TireRatioMatrix">
+  <meta property="og:site_name" content="TireRatioMatrix">
+  <meta property="og:title" content="TireRatioMatrix — Tire Size, Speedometer Error &amp; Effective Axle Gear Ratio Calculator">
+  <meta property="og:description" content="Compare 120 truck &amp; SUV tire upgrades, 80 vehicle max-fitment specs, 56 ST trailer tire Load Range C–H load tables, and 40 tire-to-gear ratio charts with live SVG blueprints.">
+  <meta property="og:url" content="https://tireratiomatrix.com/">
+  <meta property="og:type" content="website">
+  <meta property="article:modified_time" content="2026-12-17">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="canonical" href="https://tireratiomatrix.com/">
+  <link rel="expect" href="#hero-panel" blocking="render">
+  <link rel="stylesheet" href="/assets/styles.718ed2af.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"TireRatioMatrix","description":"Compare 120 truck & SUV tire upgrades, 80 vehicle max-fitment specs, 56 ST trailer tire Load Range C–H load tables, and 40 tire-to-gear ratio charts with live SVG blueprints.","url":"https://tireratiomatrix.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"Dataset","name":"TireRatioMatrix Master Automotive & Trailer Tire Dataset","description":"Compare 120 truck & SUV tire upgrades, 80 vehicle max-fitment specs, 56 ST trailer tire Load Range C–H load tables, and 40 tire-to-gear ratio charts with live SVG blueprints.","url":"https://tireratiomatrix.com/","creator":{"@type":"Organization","name":"TireRatioMatrix","url":"https://tireratiomatrix.com/"},"license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"dateModified":"2026-12-17","keywords":["tire size calculator","speedometer error","effective axle gear ratio","ST trailer tire load range"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tireratiomatrix.com/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much tire diameter increase is safe before speedometer recalibration is required?","acceptedAnswer":{"@type":"Answer","text":"Most automotive engineers and OEM service manuals set ±3.0% overall diameter change as the threshold. Exceeding +3.0% causes your speedometer to read more than 2 MPH slow at 70 MPH, alters automatic transmission shift scheduling, and reduces effective axle torque."}},{"@type":"Question","name":"How do larger truck tires change effective axle gear ratio?","acceptedAnswer":{"@type":"Answer","text":"Effective axle gear ratio equals Factory Axle Ratio multiplied by (OEM Tire Diameter divided by New Tire Diameter). Moving from a 31.6-inch OEM tire to a 35.0-inch tire drops a 3.73 axle down to an effective 3.37 ratio, reducing low-end towing acceleration."}},{"@type":"Question","name":"What is the difference between ST trailer tire Load Range D, E, F, and G?","acceptedAnswer":{"@type":"Answer","text":"Each Load Range letter represents stronger sidewall ply construction and higher maximum cold inflation pressure (65 PSI for D, 80 PSI for E, 95 PSI for F, and 110 PSI for G), increasing single-tire weight capacity from ~2,040 lbs up to 4,400 lbs on 16-inch wheels."}},{"@type":"Question","name":"How do you calculate highway engine speed at 70 MPH from tire size and gear ratio?","acceptedAnswer":{"@type":"Answer","text":"Multiply 70 MPH by your axle gear ratio, your transmission top-gear overdrive ratio (for example 0.67 on an 8-speed automatic), and 336.135, then divide by the tire outer diameter in inches."}}]}]}</script>
+  <script type="speculationrules">
+    {"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-badge">Ø/GR</span>
+        <span>TireRatioMatrix</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#comparisons">Tire Comparisons</a>
+        <a href="/#trucks">Truck Fitment</a>
+        <a href="/#trailer-tires">Trailer Tires</a>
+        <a href="/#gear-ratios">Gear Ratios</a>
+      </nav>
+      <search class="search-bar">
+        <input id="quick-jump" type="search" list="tire-pages-list" placeholder="Jump to 285/70R17, F-150, ST235/80R16, 4.10..." aria-label="Search tire comparisons, truck fitment, trailer tires, and gear ratios">
+        <datalist id="tire-pages-list"></datalist>
+      </search>
+      <div class="header-actions">
+        <button id="btn-open-binder" class="binder-btn" type="button" aria-label="Open saved tire fitment binder">📌 Binder (<span id="binder-count">0</span>)</button>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark or light color theme">🌙 Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="ad-slot ad-leaderboard" data-ad-slot="top-leaderboard" aria-hidden="true"></div>
+
+    <div class="layout-grid">
+      <main>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><span>Home</span></nav>
+        <div id="hero-panel">
+          <h1>TireRatioMatrix: Tire Size, Speedometer &amp; Effective Gear Ratio Matrix</h1>
+          <div class="eeat-stamp">
+            <span>✓ <strong>TRA Tire Geometry &amp; Axle Drivetrain Verified</strong></span>
+            <span>•</span>
+            <time datetime="2026-12-17">Updated Dec 2026</time>
+            <span>•</span>
+            <a href="/about/">Engineering Methodology →</a>
+          </div>
+        </div>
+        
+    <section class="snippet-box" aria-label="Quick Engineering Answer">
+      <h2>Tire Geometry &amp; Axle Ratio Reference</h2>
+      <p>TireRatioMatrix calculates exact metric and flotation tire outer diameter, sidewall height, revolutions per mile, speedometer error at 60 and 70 MPH, ground clearance gain, and effective axle gear ratio drop across 296 verified truck, SUV, 4x4, and ST trailer tire specifications.</p>
+    </section>
+
+    
+    <section id="tire-calc-widget" class="card" aria-label="Interactive Tire Size, Speedometer and Axle Gear Ratio Calculator">
+      <h2>Interactive Tire Size, Speedometer &amp; Effective Gear Ratio Calculator</h2>
+      <div class="svg-stage">
+        <svg id="tire-svg-blueprint" viewBox="0 0 640 275" width="640" height="275" role="img" aria-label="Live side-by-side tire outer diameter, wheel rim, and ground clearance blueprint"></svg>
+        <div class="svg-caption">Live Side-by-Side Scale Vector Blueprint — Blue = OEM Tire A • Amber = Upgrade Tire B • Dashed Blue Ring = OEM Overlay</div>
+      </div>
+
+      <div class="calc-grid">
+        <div class="calc-pane">
+          <h3>Tire A — Factory / Baseline</h3>
+          <div class="form-field" style="margin-bottom:8px">
+            <label for="calc-oem-preset">Load Common Tire Preset</label>
+            <select id="calc-oem-preset"><option value="">Quick preset...</option><option value="245/75R16">245/75R16</option><option value="265/70R16">265/70R16</option><option value="265/75R16">265/75R16</option><option value="285/75R16">285/75R16</option><option value="255/85R16">255/85R16</option><option value="245/75R17">245/75R17</option><option value="265/70R17">265/70R17</option><option value="275/70R17">275/70R17</option><option value="285/70R17">285/70R17</option><option value="285/75R17">285/75R17</option><option value="295/70R17">295/70R17</option><option value="315/70R17">315/70R17</option><option value="265/65R18">265/65R18</option><option value="275/65R18">275/65R18</option><option value="275/70R18">275/70R18</option><option value="285/70R18">285/70R18</option><option value="285/75R18">285/75R18</option><option value="295/70R18">295/70R18</option><option value="275/55R20">275/55R20</option><option value="275/60R20">275/60R20</option><option value="275/65R20">275/65R20</option><option value="285/60R20">285/60R20</option><option value="285/65R20">285/65R20</option><option value="295/60R20">295/60R20</option><option value="295/65R20">295/65R20</option><option value="31x10.50R15">31x10.50R15</option><option value="33x12.50R17">33x12.50R17</option><option value="35x12.50R17">35x12.50R17</option><option value="35x12.50R18">35x12.50R18</option><option value="35x12.50R20">35x12.50R20</option><option value="37x12.50R17">37x12.50R17</option><option value="37x12.50R20">37x12.50R20</option></select>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="calc-oem-w">Width (mm)</label>
+              <input id="calc-oem-w" type="number" min="155" max="405" step="5" value="265">
+            </div>
+            <div class="form-field">
+              <label for="calc-oem-ar">Aspect (%)</label>
+              <input id="calc-oem-ar" type="number" min="25" max="95" step="5" value="70">
+            </div>
+            <div class="form-field">
+              <label for="calc-oem-rim">Rim (in)</label>
+              <input id="calc-oem-rim" type="number" min="13" max="26" step="0.5" value="17">
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-pane pane-new">
+          <h3>Tire B — New / Upgrade</h3>
+          <div class="form-field" style="margin-bottom:8px">
+            <label for="calc-new-preset">Load Common Tire Preset</label>
+            <select id="calc-new-preset"><option value="">Quick preset...</option><option value="245/75R16">245/75R16</option><option value="265/70R16">265/70R16</option><option value="265/75R16">265/75R16</option><option value="285/75R16">285/75R16</option><option value="255/85R16">255/85R16</option><option value="245/75R17">245/75R17</option><option value="265/70R17">265/70R17</option><option value="275/70R17">275/70R17</option><option value="285/70R17">285/70R17</option><option value="285/75R17">285/75R17</option><option value="295/70R17">295/70R17</option><option value="315/70R17">315/70R17</option><option value="265/65R18">265/65R18</option><option value="275/65R18">275/65R18</option><option value="275/70R18">275/70R18</option><option value="285/70R18">285/70R18</option><option value="285/75R18">285/75R18</option><option value="295/70R18">295/70R18</option><option value="275/55R20">275/55R20</option><option value="275/60R20">275/60R20</option><option value="275/65R20">275/65R20</option><option value="285/60R20">285/60R20</option><option value="285/65R20">285/65R20</option><option value="295/60R20">295/60R20</option><option value="295/65R20">295/65R20</option><option value="31x10.50R15">31x10.50R15</option><option value="33x12.50R17">33x12.50R17</option><option value="35x12.50R17">35x12.50R17</option><option value="35x12.50R18">35x12.50R18</option><option value="35x12.50R20">35x12.50R20</option><option value="37x12.50R17">37x12.50R17</option><option value="37x12.50R20">37x12.50R20</option></select>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="calc-new-w">Width (mm)</label>
+              <input id="calc-new-w" type="number" min="155" max="405" step="5" value="285">
+            </div>
+            <div class="form-field">
+              <label for="calc-new-ar">Aspect (%)</label>
+              <input id="calc-new-ar" type="number" min="25" max="95" step="5" value="70">
+            </div>
+            <div class="form-field">
+              <label for="calc-new-rim">Rim (in)</label>
+              <input id="calc-new-rim" type="number" min="13" max="26" step="0.5" value="17">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="drivetrain-bar">
+        <div class="form-field">
+          <label for="calc-axle">Factory Axle Gear Ratio</label>
+          <select id="calc-axle">
+            <option value="3.08">3.08:1 Axle</option><option value="3.21">3.21:1 Axle</option><option value="3.31">3.31:1 Axle</option><option value="3.42">3.42:1 Axle</option><option value="3.55">3.55:1 Axle</option><option value="3.73" selected>3.73:1 Axle</option><option value="3.92">3.92:1 Axle</option><option value="4.10">4.10:1 Axle</option><option value="4.30">4.30:1 Axle</option><option value="4.56">4.56:1 Axle</option><option value="4.88">4.88:1 Axle</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="calc-od">Transmission Top Gear</label>
+          <select id="calc-od">
+            <option value="1.00">1.00:1 (Direct / Tow Lockout)</option>
+            <option value="0.69">0.69:1 (6-Speed Auto OD)</option>
+            <option value="0.67" selected>0.67:1 (8-Speed Auto OD)</option>
+            <option value="0.636">0.636:1 (10-Speed Auto OD)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card kpi-brand"><span class="kpi-label">OEM vs New Diameter</span><span class="kpi-value"><span id="out-dia-oem">--</span> → <span id="out-dia-new">--</span></span><span class="kpi-sub" id="out-dia-diff">--</span></div>
+        <div class="kpi-card kpi-accent"><span class="kpi-label">Actual Speed at 70 MPH</span><span class="kpi-value" id="out-speedo-70">--</span><span class="kpi-sub">At 60 MPH: <span id="out-speedo-60">--</span></span></div>
+        <div class="kpi-card"><span class="kpi-label">Effective Axle Ratio</span><span class="kpi-value" id="out-eff-axle">--</span><span class="kpi-sub">Restore torque: <span id="out-regear">--</span></span></div>
+        <div class="kpi-card"><span class="kpi-label">70 MPH Engine Speed</span><span class="kpi-value" id="out-rpm-70">--</span><span class="kpi-sub">Revs/mi: <span id="out-revs-mile">--</span></span></div>
+        <div class="kpi-card"><span class="kpi-label">Ground Clearance Gain</span><span class="kpi-value" id="out-clearance">--</span><span class="kpi-sub">Axle centerline lift</span></div>
+      </div>
+
+      <div id="out-calc-verdict" class="callout callout-info">Adjust any tire width, aspect ratio, rim size, or axle gear ratio above to recalculate in real time.</div>
+
+      <div class="action-bar">
+        <button id="btn-save-binder" class="btn btn-primary" type="button" data-summary="265/70R17 vs 285/70R17 (3.73 Axle)">📌 Save to Fitment Binder</button>
+        <button id="btn-share-hash" class="btn btn-accent" type="button">🔗 Copy #Hash Share Link</button>
+        <button id="btn-print-spec" class="btn" type="button">🖨️ Print Spec Sheet</button>
+      </div>
+    </section>
+  
+
+    <section id="comparisons" class="card deferred-section">
+      <h2>120 Truck &amp; SUV Tire Size Upgrade Comparisons</h2>
+      <p style="color:var(--text-muted);margin-top:0">Direct 1-click access to every metric and flotation comparison with speedometer drift, ground clearance gain, and 3.31–4.10 effective gear ratio drops.</p>
+      <div class="matrix-grid">
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-285-70r17/">
+            <span>265/70R17 vs 285/70R17</span>
+            <small>+1.1" (+3.48%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-275-70r17/">
+            <span>265/70R17 vs 275/70R17</span>
+            <small>+0.55" (+1.74%) • 70→71.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-255-80r17/">
+            <span>265/70R17 vs 255/80R17</span>
+            <small>+1.45" (+4.59%) • 70→73.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-285-75r17/">
+            <span>265/70R17 vs 285/75R17</span>
+            <small>+2.22" (+7.02%) • 70→74.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-295-70r17/">
+            <span>265/70R17 vs 295/70R17</span>
+            <small>+1.65" (+5.22%) • 70→73.7</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-315-70r17/">
+            <span>265/70R17 vs 315/70R17</span>
+            <small>+2.75" (+8.7%) • 70→76.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-33x12-50r17/">
+            <span>265/70R17 vs 33x12.50R17</span>
+            <small>+1.39" (+4.4%) • 70→73.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-35x12-50r17/">
+            <span>265/70R17 vs 35x12.50R17</span>
+            <small>+3.39" (+10.72%) • 70→77.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-65r17-vs-265-70r17/">
+            <span>265/65R17 vs 265/70R17</span>
+            <small>+1.05" (+3.44%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-65r17-vs-275-70r17/">
+            <span>265/65R17 vs 275/70R17</span>
+            <small>+1.6" (+5.24%) • 70→73.7</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-65r17-vs-285-70r17/">
+            <span>265/65R17 vs 285/70R17</span>
+            <small>+2.15" (+7.04%) • 70→74.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-65r17-vs-255-75r17/">
+            <span>265/65R17 vs 255/75R17</span>
+            <small>+1.5" (+4.91%) • 70→73.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/245-75r17-vs-265-70r17/">
+            <span>245/75R17 vs 265/70R17</span>
+            <small>+0.14" (+0.44%) • 70→70.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/245-75r17-vs-285-70r17/">
+            <span>245/75R17 vs 285/70R17</span>
+            <small>+1.24" (+3.94%) • 70→72.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/245-75r17-vs-255-80r17/">
+            <span>245/75R17 vs 255/80R17</span>
+            <small>+1.59" (+5.05%) • 70→73.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/245-75r17-vs-33x12-50r17/">
+            <span>245/75R17 vs 33x12.50R17</span>
+            <small>+1.53" (+4.86%) • 70→73.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-75r17-vs-285-70r17/">
+            <span>255/75R17 vs 285/70R17</span>
+            <small>+0.65" (+2.03%) • 70→71.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-75r17-vs-315-70r17/">
+            <span>255/75R17 vs 315/70R17</span>
+            <small>+2.3" (+7.17%) • 70→75</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-75r17-vs-35x12-50r17/">
+            <span>255/75R17 vs 35x12.50R17</span>
+            <small>+2.94" (+9.17%) • 70→76.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-70r17-vs-285-70r17/">
+            <span>275/70R17 vs 285/70R17</span>
+            <small>+0.55" (+1.71%) • 70→71.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-70r17-vs-295-70r17/">
+            <span>275/70R17 vs 295/70R17</span>
+            <small>+1.1" (+3.42%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-70r17-vs-285-75r17/">
+            <span>275/70R17 vs 285/75R17</span>
+            <small>+1.67" (+5.19%) • 70→73.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r17-vs-285-75r17/">
+            <span>285/70R17 vs 285/75R17</span>
+            <small>+1.12" (+3.42%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r17-vs-295-70r17/">
+            <span>285/70R17 vs 295/70R17</span>
+            <small>+0.55" (+1.68%) • 70→71.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r17-vs-305-70r17/">
+            <span>285/70R17 vs 305/70R17</span>
+            <small>+1.1" (+3.36%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r17-vs-315-70r17/">
+            <span>285/70R17 vs 315/70R17</span>
+            <small>+1.65" (+5.04%) • 70→73.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r17-vs-33x12-50r17/">
+            <span>285/70R17 vs 33x12.50R17</span>
+            <small>+0.29" (+0.89%) • 70→70.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r17-vs-35x12-50r17/">
+            <span>285/70R17 vs 35x12.50R17</span>
+            <small>+2.29" (+7%) • 70→74.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r17-vs-37x12-50r17/">
+            <span>285/70R17 vs 37x12.50R17</span>
+            <small>+4.29" (+13.12%) • 70→79.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-75r17-vs-315-70r17/">
+            <span>285/75R17 vs 315/70R17</span>
+            <small>+0.53" (+1.57%) • 70→71.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-75r17-vs-35x12-50r17/">
+            <span>285/75R17 vs 35x12.50R17</span>
+            <small>+1.17" (+3.46%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-70r17-vs-315-70r17/">
+            <span>295/70R17 vs 315/70R17</span>
+            <small>+1.1" (+3.31%) • 70→72.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-70r17-vs-35x12-50r17/">
+            <span>295/70R17 vs 35x12.50R17</span>
+            <small>+1.74" (+5.23%) • 70→73.7</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/315-70r17-vs-35x12-50r17/">
+            <span>315/70R17 vs 35x12.50R17</span>
+            <small>+0.64" (+1.86%) • 70→71.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/315-70r17-vs-37x12-50r17/">
+            <span>315/70R17 vs 37x12.50R17</span>
+            <small>+2.64" (+7.68%) • 70→75.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/35x12-50r17-vs-37x12-50r17/">
+            <span>35x12.50R17 vs 37x12.50R17</span>
+            <small>+2" (+5.71%) • 70→74</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/33x12-50r17-vs-35x12-50r17/">
+            <span>33x12.50R17 vs 35x12.50R17</span>
+            <small>+2" (+6.06%) • 70→74.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/235-75r17-vs-265-70r17/">
+            <span>235/75R17 vs 265/70R17</span>
+            <small>+0.73" (+2.36%) • 70→71.7</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-80r17-vs-285-70r17/">
+            <span>255/80R17 vs 285/70R17</span>
+            <small>-0.35" (-1.06%) • 70→69.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r17-vs-305-65r17/">
+            <span>265/70R17 vs 305/65R17</span>
+            <small>+1" (+3.16%) • 70→72.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-295-70r18/">
+            <span>275/65R18 vs 295/70R18</span>
+            <small>+2.19" (+6.83%) • 70→74.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-275-70r18/">
+            <span>275/65R18 vs 275/70R18</span>
+            <small>+1.09" (+3.4%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-285-65r18/">
+            <span>275/65R18 vs 285/65R18</span>
+            <small>+0.52" (+1.62%) • 70→71.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-285-70r18/">
+            <span>275/65R18 vs 285/70R18</span>
+            <small>+1.64" (+5.11%) • 70→73.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-285-75r18/">
+            <span>275/65R18 vs 285/75R18</span>
+            <small>+2.76" (+8.61%) • 70→76</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-305-65r18/">
+            <span>275/65R18 vs 305/65R18</span>
+            <small>+1.54" (+4.8%) • 70→73.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-33x12-50r18/">
+            <span>275/65R18 vs 33x12.50R18</span>
+            <small>+0.93" (+2.9%) • 70→72</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r18-vs-35x12-50r18/">
+            <span>275/65R18 vs 35x12.50R18</span>
+            <small>+2.93" (+9.14%) • 70→76.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-65r18-vs-275-65r18/">
+            <span>265/65R18 vs 275/65R18</span>
+            <small>+0.51" (+1.62%) • 70→71.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-65r18-vs-275-70r18/">
+            <span>265/65R18 vs 275/70R18</span>
+            <small>+1.6" (+5.07%) • 70→73.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-65r18-vs-285-65r18/">
+            <span>265/65R18 vs 285/65R18</span>
+            <small>+1.03" (+3.26%) • 70→72.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r18-vs-275-70r18/">
+            <span>265/70R18 vs 275/70R18</span>
+            <small>+0.55" (+1.69%) • 70→71.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r18-vs-285-70r18/">
+            <span>265/70R18 vs 285/70R18</span>
+            <small>+1.1" (+3.37%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r18-vs-295-70r18/">
+            <span>265/70R18 vs 295/70R18</span>
+            <small>+1.65" (+5.06%) • 70→73.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r18-vs-285-75r18/">
+            <span>265/70R18 vs 285/75R18</span>
+            <small>+2.22" (+6.81%) • 70→74.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-70r18-vs-295-70r18/">
+            <span>275/70R18 vs 295/70R18</span>
+            <small>+1.1" (+3.32%) • 70→72.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-70r18-vs-285-75r18/">
+            <span>275/70R18 vs 285/75R18</span>
+            <small>+1.67" (+5.04%) • 70→73.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-70r18-vs-35x12-50r18/">
+            <span>275/70R18 vs 35x12.50R18</span>
+            <small>+1.84" (+5.55%) • 70→73.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-70r18-vs-37x12-50r18/">
+            <span>275/70R18 vs 37x12.50R18</span>
+            <small>+3.84" (+11.58%) • 70→78.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-65r18-vs-295-70r18/">
+            <span>285/65R18 vs 295/70R18</span>
+            <small>+1.67" (+5.12%) • 70→73.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-70r18-vs-295-70r18/">
+            <span>285/70R18 vs 295/70R18</span>
+            <small>+0.55" (+1.63%) • 70→71.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-75r18-vs-295-70r18/">
+            <span>285/75R18 vs 295/70R18</span>
+            <small>-0.57" (-1.64%) • 70→68.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-75r18-vs-35x12-50r18/">
+            <span>285/75R18 vs 35x12.50R18</span>
+            <small>+0.17" (+0.49%) • 70→70.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-70r18-vs-35x12-50r18/">
+            <span>295/70R18 vs 35x12.50R18</span>
+            <small>+0.74" (+2.16%) • 70→71.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-70r18-vs-305-70r18/">
+            <span>295/70R18 vs 305/70R18</span>
+            <small>+0.55" (+1.61%) • 70→71.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-70r18-vs-275-65r18/">
+            <span>255/70R18 vs 275/65R18</span>
+            <small>+0.01" (+0.03%) • 70→70</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-70r18-vs-275-70r18/">
+            <span>255/70R18 vs 275/70R18</span>
+            <small>+1.1" (+3.43%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-70r18-vs-285-65r18/">
+            <span>255/70R18 vs 285/65R18</span>
+            <small>+0.53" (+1.65%) • 70→71.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-60r18-vs-265-65r18/">
+            <span>265/60R18 vs 265/65R18</span>
+            <small>+1.04" (+3.41%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-60r18-vs-275-65r18/">
+            <span>265/60R18 vs 275/65R18</span>
+            <small>+1.55" (+5.08%) • 70→73.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-35x12-50r20/">
+            <span>275/60R20 vs 35x12.50R20</span>
+            <small>+2.01" (+6.09%) • 70→74.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-275-60r20/">
+            <span>275/55R20 vs 275/60R20</span>
+            <small>+1.08" (+3.38%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-275-65r20/">
+            <span>275/55R20 vs 275/65R20</span>
+            <small>+2.16" (+6.77%) • 70→74.7</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-285-55r20/">
+            <span>275/55R20 vs 285/55R20</span>
+            <small>+0.43" (+1.35%) • 70→70.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-285-60r20/">
+            <span>275/55R20 vs 285/60R20</span>
+            <small>+1.55" (+4.86%) • 70→73.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-295-60r20/">
+            <span>275/55R20 vs 295/60R20</span>
+            <small>+2.03" (+6.36%) • 70→74.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-305-55r20/">
+            <span>275/55R20 vs 305/55R20</span>
+            <small>+1.3" (+4.07%) • 70→72.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-33x12-50r20/">
+            <span>275/55R20 vs 33x12.50R20</span>
+            <small>+1.09" (+3.42%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-55r20-vs-35x12-50r20/">
+            <span>275/55R20 vs 35x12.50R20</span>
+            <small>+3.09" (+9.68%) • 70→76.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-275-65r20/">
+            <span>275/60R20 vs 275/65R20</span>
+            <small>+1.08" (+3.27%) • 70→72.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-285-60r20/">
+            <span>275/60R20 vs 285/60R20</span>
+            <small>+0.47" (+1.42%) • 70→71</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-285-65r20/">
+            <span>275/60R20 vs 285/65R20</span>
+            <small>+1.6" (+4.85%) • 70→73.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-295-60r20/">
+            <span>275/60R20 vs 295/60R20</span>
+            <small>+0.95" (+2.88%) • 70→72</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-295-65r20/">
+            <span>275/60R20 vs 295/65R20</span>
+            <small>+2.11" (+6.4%) • 70→74.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-305-55r20/">
+            <span>275/60R20 vs 305/55R20</span>
+            <small>+0.22" (+0.67%) • 70→70.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-60r20-vs-33x12-50r20/">
+            <span>275/60R20 vs 33x12.50R20</span>
+            <small>+0.01" (+0.03%) • 70→70</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r20-vs-285-65r20/">
+            <span>275/65R20 vs 285/65R20</span>
+            <small>+0.52" (+1.53%) • 70→71.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r20-vs-295-65r20/">
+            <span>275/65R20 vs 295/65R20</span>
+            <small>+1.03" (+3.02%) • 70→72.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r20-vs-35x12-50r20/">
+            <span>275/65R20 vs 35x12.50R20</span>
+            <small>+0.93" (+2.73%) • 70→71.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/275-65r20-vs-37x12-50r20/">
+            <span>275/65R20 vs 37x12.50R20</span>
+            <small>+2.93" (+8.6%) • 70→76</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-60r20-vs-295-60r20/">
+            <span>285/60R20 vs 295/60R20</span>
+            <small>+0.48" (+1.43%) • 70→71</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-65r20-vs-295-65r20/">
+            <span>285/65R20 vs 295/65R20</span>
+            <small>+0.51" (+1.47%) • 70→71</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-65r20-vs-35x12-50r20/">
+            <span>285/65R20 vs 35x12.50R20</span>
+            <small>+0.41" (+1.19%) • 70→70.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-60r20-vs-295-65r20/">
+            <span>295/60R20 vs 295/65R20</span>
+            <small>+1.16" (+3.42%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-60r20-vs-35x12-50r20/">
+            <span>295/60R20 vs 35x12.50R20</span>
+            <small>+1.06" (+3.12%) • 70→72.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-65r20-vs-35x12-50r20/">
+            <span>295/65R20 vs 35x12.50R20</span>
+            <small>-0.1" (-0.28%) • 70→69.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/295-65r20-vs-37x12-50r20/">
+            <span>295/65R20 vs 37x12.50R20</span>
+            <small>+1.9" (+5.41%) • 70→73.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/35x12-50r20-vs-37x12-50r20/">
+            <span>35x12.50R20 vs 37x12.50R20</span>
+            <small>+2" (+5.71%) • 70→74</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/33x12-50r20-vs-35x12-50r20/">
+            <span>33x12.50R20 vs 35x12.50R20</span>
+            <small>+2" (+6.06%) • 70→74.2</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-50r20-vs-275-55r20/">
+            <span>265/50R20 vs 275/55R20</span>
+            <small>+1.48" (+4.86%) • 70→73.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-75r16-vs-285-75r16/">
+            <span>265/75R16 vs 285/75R16</span>
+            <small>+1.18" (+3.73%) • 70→72.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-75r16-vs-255-85r16/">
+            <span>265/75R16 vs 255/85R16</span>
+            <small>+1.42" (+4.49%) • 70→73.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-75r16-vs-295-75r16/">
+            <span>265/75R16 vs 295/75R16</span>
+            <small>+1.77" (+5.59%) • 70→73.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-75r16-vs-305-70r16/">
+            <span>265/75R16 vs 305/70R16</span>
+            <small>+1.16" (+3.67%) • 70→72.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-75r16-vs-315-75r16/">
+            <span>265/75R16 vs 315/75R16</span>
+            <small>+2.95" (+9.32%) • 70→76.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r16-vs-265-75r16/">
+            <span>265/70R16 vs 265/75R16</span>
+            <small>+1.04" (+3.4%) • 70→72.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r16-vs-285-75r16/">
+            <span>265/70R16 vs 285/75R16</span>
+            <small>+2.22" (+7.25%) • 70→75.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/265-70r16-vs-255-85r16/">
+            <span>265/70R16 vs 255/85R16</span>
+            <small>+2.46" (+8.04%) • 70→75.6</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/245-75r16-vs-265-75r16/">
+            <span>245/75R16 vs 265/75R16</span>
+            <small>+1.18" (+3.87%) • 70→72.7</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/245-75r16-vs-285-75r16/">
+            <span>245/75R16 vs 285/75R16</span>
+            <small>+2.36" (+7.75%) • 70→75.4</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/245-75r16-vs-235-85r16/">
+            <span>245/75R16 vs 235/85R16</span>
+            <small>+1.26" (+4.14%) • 70→72.9</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/235-85r16-vs-265-75r16/">
+            <span>235/85R16 vs 265/75R16</span>
+            <small>-0.08" (-0.25%) • 70→69.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/235-85r16-vs-255-85r16/">
+            <span>235/85R16 vs 255/85R16</span>
+            <small>+1.34" (+4.22%) • 70→73</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-75r16-vs-315-75r16/">
+            <span>285/75R16 vs 315/75R16</span>
+            <small>+1.77" (+5.39%) • 70→73.8</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-75r16-vs-295-75r16/">
+            <span>285/75R16 vs 295/75R16</span>
+            <small>+0.59" (+1.8%) • 70→71.3</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/285-75r16-vs-305-70r16/">
+            <span>285/75R16 vs 305/70R16</span>
+            <small>-0.02" (-0.06%) • 70→70</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/255-85r16-vs-285-75r16/">
+            <span>255/85R16 vs 285/75R16</span>
+            <small>-0.24" (-0.73%) • 70→69.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/235-75r15-vs-31x10-50r15/">
+            <span>235/75R15 vs 31x10.50R15</span>
+            <small>+2.12" (+7.34%) • 70→75.1</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/31x10-50r15-vs-33x12-50r15/">
+            <span>31x10.50R15 vs 33x12.50R15</span>
+            <small>+2" (+6.45%) • 70→74.5</small>
+          </a>
+        
+          <a class="link-chip" href="/compare/33x12-50r15-vs-35x12-50r15/">
+            <span>33x12.50R15 vs 35x12.50R15</span>
+            <small>+2" (+6.06%) • 70→74.2</small>
+          </a>
+        
+      </div>
+    </section>
+
+    <section id="trucks" class="card deferred-section">
+      <h2>80 Truck &amp; SUV Max Tire Fitment &amp; Gear Ratio Guides</h2>
+      <p style="color:var(--text-muted);margin-top:0">Verified max stock, 2"–2.5" leveled, and 4-inch lifted tire sizes, bolt patterns, wheel offsets, and Load Range E towing specs.</p>
+      <div class="matrix-grid">
+        
+          <a class="link-chip" href="/trucks/ford-f-150-2021-2026-4wd/">
+            <span>Ford F-150 (2021–2026) 4WD</span>
+            <small>Stock 275/60R20 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-150-2015-2020-4wd/">
+            <span>Ford F-150 (2015–2020) 4WD</span>
+            <small>Stock 275/60R20 • Level 285/65R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-150-2009-2014-4wd/">
+            <span>Ford F-150 (2009–2014) 4WD</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-150-tremor-2021-2026/">
+            <span>Ford F-150 Tremor (2021–2026)</span>
+            <small>Stock 285/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-150-raptor-gen-3-2021-2026/">
+            <span>Ford F-150 Raptor (Gen 3 2021–2026)</span>
+            <small>Stock 315/70R17 • Level 37x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-150-powerboost-hybrid-2021-2026/">
+            <span>Ford F-150 PowerBoost Hybrid (2021–2026)</span>
+            <small>Stock 275/60R20 • Level 275/65R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-150-lightning-ev-2022-2026/">
+            <span>Ford F-150 Lightning EV (2022–2026)</span>
+            <small>Stock 275/60R20 • Level 275/65R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-150-2wd-2015-2026/">
+            <span>Ford F-150 2WD (2015–2026)</span>
+            <small>Stock 265/70R17 • Level 275/60R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-250-super-duty-2023-2026-4wd/">
+            <span>Ford F-250 Super Duty (2023–2026) 4WD</span>
+            <small>Stock 285/75R18 • Level 35x12.50R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-250-super-duty-2017-2022-4wd/">
+            <span>Ford F-250 Super Duty (2017–2022) 4WD</span>
+            <small>Stock 295/70R18 • Level 35x12.50R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-250-super-duty-2011-2016-4wd/">
+            <span>Ford F-250 Super Duty (2011–2016) 4WD</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-250-f-350-tremor-2020-2026/">
+            <span>Ford F-250 / F-350 Tremor (2020–2026)</span>
+            <small>Stock 285/75R18 • Level 35x12.50R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-350-super-duty-srw-2017-2026/">
+            <span>Ford F-350 Super Duty SRW (2017–2026)</span>
+            <small>Stock 295/65R20 • Level 35x12.50R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-f-350-f-450-super-duty-drw-dually/">
+            <span>Ford F-350 / F-450 Super Duty DRW Dually</span>
+            <small>Stock 255/80R17 • Level 255/80R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-1500-2019-2026-4wd/">
+            <span>Chevy Silverado 1500 (2019–2026) 4WD</span>
+            <small>Stock 275/60R20 • Level 285/60R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-1500-trail-boss-2019-2026/">
+            <span>Chevy Silverado 1500 Trail Boss (2019–2026)</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-1500-zr2-2022-2026/">
+            <span>Chevy Silverado 1500 ZR2 (2022–2026)</span>
+            <small>Stock 285/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-1500-2014-2018-4wd/">
+            <span>Chevy Silverado 1500 (2014–2018) 4WD</span>
+            <small>Stock 275/55R20 • Level 275/60R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-1500-2007-2013-4wd/">
+            <span>Chevy Silverado 1500 (2007–2013) 4WD</span>
+            <small>Stock 275/65R18 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-2500hd-2020-2026-4wd/">
+            <span>Chevy Silverado 2500HD (2020–2026) 4WD</span>
+            <small>Stock 285/75R18 • Level 35x12.50R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-2500hd-zr2-2024-2026/">
+            <span>Chevy Silverado 2500HD ZR2 (2024–2026)</span>
+            <small>Stock 305/70R18 • Level 35x12.50R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-2500hd-2011-2019-4wd/">
+            <span>Chevy Silverado 2500HD (2011–2019) 4WD</span>
+            <small>Stock 275/70R18 • Level 285/75R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-silverado-3500hd-drw-2020-2026/">
+            <span>Chevy Silverado 3500HD DRW (2020–2026)</span>
+            <small>Stock 235/80R17 • Level 255/80R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/gmc-sierra-1500-2019-2026-4wd/">
+            <span>GMC Sierra 1500 (2019–2026) 4WD</span>
+            <small>Stock 275/60R20 • Level 285/60R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/gmc-sierra-1500-at4-2019-2026/">
+            <span>GMC Sierra 1500 AT4 (2019–2026)</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/gmc-sierra-1500-at4x-2022-2026/">
+            <span>GMC Sierra 1500 AT4X (2022–2026)</span>
+            <small>Stock 285/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/gmc-sierra-2500hd-at4-denali-2020-2026/">
+            <span>GMC Sierra 2500HD AT4 / Denali (2020–2026)</span>
+            <small>Stock 285/75R18 • Level 35x12.50R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-colorado-2023-2026-4wd/">
+            <span>Chevy Colorado (2023–2026) 4WD</span>
+            <small>Stock 265/70R17 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-colorado-zr2-bison-2023-2026/">
+            <span>Chevy Colorado ZR2 / Bison (2023–2026)</span>
+            <small>Stock 285/70R17 • Level 315/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-colorado-2015-2022-4wd/">
+            <span>Chevy Colorado (2015–2022) 4WD</span>
+            <small>Stock 265/65R17 • Level 265/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/gmc-canyon-at4-at4x-2023-2026/">
+            <span>GMC Canyon AT4 / AT4X (2023–2026)</span>
+            <small>Stock 275/70R18 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-tahoe-z71-yukon-at4-2021-2026/">
+            <span>Chevy Tahoe Z71 / Yukon AT4 (2021–2026)</span>
+            <small>Stock 275/60R20 • Level 275/65R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/chevy-suburban-gmc-yukon-xl-2021-2026/">
+            <span>Chevy Suburban / GMC Yukon XL (2021–2026)</span>
+            <small>Stock 275/60R20 • Level 285/60R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-1500-dt-2019-2026-4wd/">
+            <span>Ram 1500 DT (2019–2026) 4WD</span>
+            <small>Stock 275/60R20 • Level 295/60R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-1500-rebel-2019-2026/">
+            <span>Ram 1500 Rebel (2019–2026)</span>
+            <small>Stock 285/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-1500-trx-rho-2021-2026/">
+            <span>Ram 1500 TRX / RHO (2021–2026)</span>
+            <small>Stock 325/65R18 • Level 37x12.50R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-1500-ds-classic-2009-2018-4wd/">
+            <span>Ram 1500 DS Classic (2009–2018) 4WD</span>
+            <small>Stock 275/60R20 • Level 285/65R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-2500-2019-2026-4wd/">
+            <span>Ram 2500 (2019–2026) 4WD</span>
+            <small>Stock 285/75R18 • Level 35x12.50R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-2500-2014-2018-4wd/">
+            <span>Ram 2500 (2014–2018) 4WD</span>
+            <small>Stock 285/75R18 • Level 35x12.50R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-2500-power-wagon-2019-2026/">
+            <span>Ram 2500 Power Wagon (2019–2026)</span>
+            <small>Stock 285/75R17 • Level 35x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-3500-srw-2019-2026-4wd/">
+            <span>Ram 3500 SRW (2019–2026) 4WD</span>
+            <small>Stock 295/70R18 • Level 35x12.50R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ram-3500-drw-dually-2019-2026/">
+            <span>Ram 3500 DRW Dually (2019–2026)</span>
+            <small>Stock 235/80R17 • Level 255/80R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tacoma-4th-gen-2024-2026-4wd/">
+            <span>Toyota Tacoma (4th Gen 2024–2026) 4WD</span>
+            <small>Stock 285/70R17 • Level 285/75R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tacoma-trd-pro-trailhunter-2024-2026/">
+            <span>Toyota Tacoma TRD Pro / Trailhunter (2024–2026)</span>
+            <small>Stock 285/70R18 • Level 35x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tacoma-3rd-gen-2016-2023-4wd/">
+            <span>Toyota Tacoma (3rd Gen 2016–2023) 4WD</span>
+            <small>Stock 265/75R16 • Level 285/75R16</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tacoma-trd-pro-2017-2023/">
+            <span>Toyota Tacoma TRD Pro (2017–2023)</span>
+            <small>Stock 265/75R16 • Level 285/75R16</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tacoma-2nd-gen-2005-2015-4wd/">
+            <span>Toyota Tacoma (2nd Gen 2005–2015) 4WD</span>
+            <small>Stock 265/75R16 • Level 285/75R16</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tundra-3rd-gen-2022-2026-4wd/">
+            <span>Toyota Tundra (3rd Gen 2022–2026) 4WD</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tundra-trd-pro-2022-2026/">
+            <span>Toyota Tundra TRD Pro (2022–2026)</span>
+            <small>Stock 285/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-tundra-2nd-gen-2007-2021-4wd/">
+            <span>Toyota Tundra (2nd Gen 2007–2021) 4WD</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-4runner-6th-gen-2025-2026-4wd/">
+            <span>Toyota 4Runner (6th Gen 2025–2026) 4WD</span>
+            <small>Stock 285/70R17 • Level 285/75R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-4runner-5th-gen-2010-2024-4wd/">
+            <span>Toyota 4Runner (5th Gen 2010–2024) 4WD</span>
+            <small>Stock 275/70R17 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-4runner-trd-pro-2015-2024/">
+            <span>Toyota 4Runner TRD Pro (2015–2024)</span>
+            <small>Stock 275/70R17 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-land-cruiser-250-2024-2026/">
+            <span>Toyota Land Cruiser 250 (2024–2026)</span>
+            <small>Stock 275/70R18 • Level 285/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/toyota-sequoia-3rd-gen-2023-2026-4wd/">
+            <span>Toyota Sequoia (3rd Gen 2023–2026) 4WD</span>
+            <small>Stock 275/60R20 • Level 285/65R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/lexus-gx460-gx550-overtrail-2014-2026/">
+            <span>Lexus GX460 / GX550 Overtrail (2014–2026)</span>
+            <small>Stock 265/70R18 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-wrangler-jl-sport-sahara-2018-2026/">
+            <span>Jeep Wrangler JL Sport / Sahara (2018–2026)</span>
+            <small>Stock 285/70R17 • Level 315/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-wrangler-jl-rubicon-2018-2026/">
+            <span>Jeep Wrangler JL Rubicon (2018–2026)</span>
+            <small>Stock 315/70R17 • Level 35x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-wrangler-jl-rubicon-392-xtreme-35/">
+            <span>Jeep Wrangler JL Rubicon 392 / Xtreme 35</span>
+            <small>Stock 315/70R17 • Level 37x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-wrangler-jk-sport-sahara-2007-2018/">
+            <span>Jeep Wrangler JK Sport / Sahara (2007–2018)</span>
+            <small>Stock 285/70R17 • Level 33x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-wrangler-jk-rubicon-2007-2018/">
+            <span>Jeep Wrangler JK Rubicon (2007–2018)</span>
+            <small>Stock 285/70R17 • Level 35x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-gladiator-jt-sport-overland-2020-2026/">
+            <span>Jeep Gladiator JT Sport / Overland (2020–2026)</span>
+            <small>Stock 285/70R17 • Level 35x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-gladiator-jt-rubicon-mojave-2020-2026/">
+            <span>Jeep Gladiator JT Rubicon / Mojave (2020–2026)</span>
+            <small>Stock 315/70R17 • Level 35x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/jeep-grand-cherokee-trailhawk-2017-2026/">
+            <span>Jeep Grand Cherokee Trailhawk (2017–2026)</span>
+            <small>Stock 265/65R18 • Level 275/65R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-bronco-base-big-bend-2021-2026/">
+            <span>Ford Bronco Base / Big Bend (2021–2026)</span>
+            <small>Stock 285/70R17 • Level 315/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-bronco-badlands-sasquatch-2021-2026/">
+            <span>Ford Bronco Badlands / Sasquatch (2021–2026)</span>
+            <small>Stock 315/70R17 • Level 37x12.50R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-bronco-sport-badlands-2021-2026/">
+            <span>Ford Bronco Sport Badlands (2021–2026)</span>
+            <small>Stock 245/65R17 • Level 245/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-ranger-2024-2026-4wd/">
+            <span>Ford Ranger (2024–2026) 4WD</span>
+            <small>Stock 265/70R17 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-ranger-2019-2023-4wd/">
+            <span>Ford Ranger (2019–2023) 4WD</span>
+            <small>Stock 265/70R17 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-ranger-raptor-2024-2026/">
+            <span>Ford Ranger Raptor (2024–2026)</span>
+            <small>Stock 285/70R17 • Level 315/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/nissan-frontier-2022-2026-pro-4x/">
+            <span>Nissan Frontier (2022–2026) PRO-4X</span>
+            <small>Stock 265/70R17 • Level 285/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/nissan-frontier-2005-2021-4wd/">
+            <span>Nissan Frontier (2005–2021) 4WD</span>
+            <small>Stock 265/75R16 • Level 285/75R16</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/nissan-titan-titan-pro-4x-2017-2024/">
+            <span>Nissan Titan / Titan PRO-4X (2017–2024)</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/nissan-titan-xd-cummins-gas-2016-2024/">
+            <span>Nissan Titan XD Cummins / Gas (2016–2024)</span>
+            <small>Stock 275/70R18 • Level 295/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-maverick-awd-tremor-2022-2026/">
+            <span>Ford Maverick AWD / Tremor (2022–2026)</span>
+            <small>Stock 245/65R17 • Level 245/70R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/ford-expedition-timberline-4wd-2018-2026/">
+            <span>Ford Expedition Timberline / 4WD (2018–2026)</span>
+            <small>Stock 275/60R20 • Level 285/70R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/honda-ridgeline-trailsport-2021-2026/">
+            <span>Honda Ridgeline TrailSport (2021–2026)</span>
+            <small>Stock 245/65R18 • Level 265/60R18</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/rivian-r1t-r1s-all-terrain-2022-2026/">
+            <span>Rivian R1T / R1S All-Terrain (2022–2026)</span>
+            <small>Stock 275/65R20 • Level 285/65R20</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/subaru-outback-wilderness-2022-2026/">
+            <span>Subaru Outback Wilderness (2022–2026)</span>
+            <small>Stock 235/65R17 • Level 245/65R17</small>
+          </a>
+        
+          <a class="link-chip" href="/trucks/tesla-cybertruck-awd-cyberbeast-2024-2026/">
+            <span>Tesla Cybertruck AWD / Cyberbeast (2024–2026)</span>
+            <small>Stock 285/65R20 • Level 295/65R20</small>
+          </a>
+        
+      </div>
+    </section>
+
+    <section id="trailer-tires" class="card deferred-section">
+      <h2>56 ST Trailer Tire Load Range C–H Capacity &amp; PSI Charts</h2>
+      <p style="color:var(--text-muted);margin-top:0">Max single-tire capacity, cold inflation PSI, M/N speed ratings, and tandem vs triple axle 15%–20% safety-margin ratings.</p>
+      <div class="matrix-grid">
+        
+          <a class="link-chip" href="/trailer-tires/st175-80r13-load-range-c/">
+            <span>ST175/80R13 Load Range C</span>
+            <small>1,360 lb • 50 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st175-80r13-load-range-d/">
+            <span>ST175/80R13 Load Range D</span>
+            <small>1,610 lb • 65 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st185-80r13-load-range-c/">
+            <span>ST185/80R13 Load Range C</span>
+            <small>1,480 lb • 50 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st185-80r13-load-range-d/">
+            <span>ST185/80R13 Load Range D</span>
+            <small>1,710 lb • 65 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r14-load-range-c/">
+            <span>ST205/75R14 Load Range C</span>
+            <small>1,760 lb • 50 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r14-load-range-d/">
+            <span>ST205/75R14 Load Range D</span>
+            <small>2,040 lb • 65 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st215-75r14-load-range-c/">
+            <span>ST215/75R14 Load Range C</span>
+            <small>1,870 lb • 50 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st215-75r14-load-range-d/">
+            <span>ST215/75R14 Load Range D</span>
+            <small>2,200 lb • 65 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r15-load-range-c/">
+            <span>ST205/75R15 Load Range C</span>
+            <small>1,820 lb • 50 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r15-load-range-d/">
+            <span>ST205/75R15 Load Range D</span>
+            <small>2,150 lb • 65 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r15-load-range-e/">
+            <span>ST205/75R15 Load Range E</span>
+            <small>2,400 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-d/">
+            <span>ST225/75R15 Load Range D</span>
+            <small>2,540 lb • 65 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-e/">
+            <span>ST225/75R15 Load Range E</span>
+            <small>2,830 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-f/">
+            <span>ST225/75R15 Load Range F</span>
+            <small>3,195 lb • 95 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-e/">
+            <span>ST235/80R16 Load Range E</span>
+            <small>3,520 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-f/">
+            <span>ST235/80R16 Load Range F</span>
+            <small>3,750 lb • 95 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-g/">
+            <span>ST235/80R16 Load Range G</span>
+            <small>4,080 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-85r16-load-range-e/">
+            <span>ST235/85R16 Load Range E</span>
+            <small>3,640 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-85r16-load-range-f/">
+            <span>ST235/85R16 Load Range F</span>
+            <small>3,960 lb • 95 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-85r16-load-range-g/">
+            <span>ST235/85R16 Load Range G</span>
+            <small>4,400 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-90r16-load-range-e/">
+            <span>ST225/90R16 Load Range E</span>
+            <small>3,440 lb • 80 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st215-75r17-5-load-range-h/">
+            <span>ST215/75R17.5 Load Range H</span>
+            <small>4,805 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-75r17-5-load-range-h/">
+            <span>ST235/75R17.5 Load Range H</span>
+            <small>6,005 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st245-70r17-5-load-range-h/">
+            <span>ST245/70R17.5 Load Range H</span>
+            <small>6,005 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-e-triple-axle/">
+            <span>ST235/80R16 Load E (Triple Axle)</span>
+            <small>3,520 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-g-triple-axle/">
+            <span>ST235/80R16 Load G (Triple Axle)</span>
+            <small>4,080 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-85r16-load-range-g-triple-axle/">
+            <span>ST235/85R16 Load G (Triple Axle)</span>
+            <small>4,400 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-e-triple-axle/">
+            <span>ST225/75R15 Load E (Triple Axle)</span>
+            <small>2,830 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r14-load-range-d-tandem-axle-boat-trailer/">
+            <span>ST205/75R14 Load D — Tandem 7,000 lb GVWR</span>
+            <small>2,040 lb • 65 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r14-load-range-c-tandem-enclosed-cargo/">
+            <span>ST205/75R14 Load C — Tandem 7,000 lb Enclosed</span>
+            <small>1,760 lb • 50 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r15-load-range-d-single-axle-travel-trailer/">
+            <span>ST205/75R15 Load D — Single 3,500 lb Travel</span>
+            <small>2,150 lb • 65 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r15-load-range-d-tandem-car-hauler/">
+            <span>ST205/75R15 Load D — Tandem 7,000 lb Car</span>
+            <small>2,150 lb • 65 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r15-load-range-e-tandem-camper-upgrade/">
+            <span>ST205/75R15 Load E — Tandem 7,000 lb Camper</span>
+            <small>2,400 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-d-tandem-10k-enclosed-trailer/">
+            <span>ST225/75R15 Load D — Tandem 10,000 lb Enclosed</span>
+            <small>2,540 lb • 65 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-e-tandem-travel-trailer-rv/">
+            <span>ST225/75R15 Load E — Tandem 10,400 lb Travel</span>
+            <small>2,830 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-e-tandem-10k-car-hauler/">
+            <span>ST225/75R15 Load E — Tandem 10,000 lb Car</span>
+            <small>2,830 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-e-tandem-offshore-boat-trailer/">
+            <span>ST225/75R15 Load E — Tandem 10,400 lb Offshore</span>
+            <small>2,830 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-f-tandem-12k-equipment-trailer/">
+            <span>ST225/75R15 Load F — Tandem 12,000 lb 6K-Axle</span>
+            <small>3,195 lb • 95 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-e-tandem-14k-dump-trailer/">
+            <span>ST235/80R16 Load E — Tandem 14,000 lb Dump</span>
+            <small>3,520 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-e-tandem-14k-fifth-wheel/">
+            <span>ST235/80R16 Load E — Tandem 14,000 lb 5th</span>
+            <small>3,520 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-e-tandem-14k-equipment-trailer/">
+            <span>ST235/80R16 Load E — Tandem 14,000 lb Skid-Steer</span>
+            <small>3,520 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-f-tandem-14k-dump-upgrade/">
+            <span>ST235/80R16 Load F — Tandem 14,000 lb Heavy</span>
+            <small>3,750 lb • 95 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-g-tandem-16k-gooseneck-trailer/">
+            <span>ST235/80R16 Load G — Tandem 14,000–16,000 lb Commercial</span>
+            <small>4,080 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-80r16-load-range-g-tandem-16k-fifth-wheel/">
+            <span>ST235/80R16 Load G — Tandem 16,000 lb Luxury</span>
+            <small>4,080 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-85r16-load-range-e-tandem-14k-horse-trailer/">
+            <span>ST235/85R16 Load E — Tandem 14,000 lb Livestock</span>
+            <small>3,640 lb • 80 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-85r16-load-range-g-tandem-16k-dump-trailer/">
+            <span>ST235/85R16 Load G — Tandem 16,000 lb Commercial</span>
+            <small>4,400 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-85r16-load-range-g-dual-tandem-20k-gooseneck/">
+            <span>ST235/85R16 Load G — Dual-Tandem 20,000 lb Gooseneck</span>
+            <small>4,400 lb • 110 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st215-75r17-5-load-range-h-tandem-16k-17-5-upgrade/">
+            <span>ST215/75R17.5 Load H — Tandem 16,000 lb Commercial</span>
+            <small>4,805 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st215-75r17-5-load-range-h-triple-24k-boat-toy-hauler/">
+            <span>ST215/75R17.5 Load H — Triple-Axle 24,000 lb Heavy</span>
+            <small>4,805 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-75r17-5-load-range-h-tandem-20k-super-single/">
+            <span>ST235/75R17.5 Load H — Tandem 20,000 lb Single-Wheel</span>
+            <small>6,005 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st235-75r17-5-load-range-h-triple-30k-heavy-equipment/">
+            <span>ST235/75R17.5 Load H — Triple-Axle 30,000 lb Commercial</span>
+            <small>6,005 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st245-70r17-5-load-range-h-triple-30k-lowboy-trailer/">
+            <span>ST245/70R17.5 Load H — Triple-Axle 30,000 lb Lowboy</span>
+            <small>6,005 lb • 125 PSI • L (75 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st225-75r15-load-range-d-triple-15k-boat-trailer/">
+            <span>ST225/75R15 Load D — Triple-Axle 15,000 lb Pontoon</span>
+            <small>2,540 lb • 65 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st215-75r14-load-range-d-tandem-wake-boat-trailer/">
+            <span>ST215/75R14 Load D — Tandem 7,000 lb Bass</span>
+            <small>2,200 lb • 65 PSI • N (87 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st175-80r13-load-range-d-tandem-compact-boat/">
+            <span>ST175/80R13 Load D — Tandem 5,000 lb Compact</span>
+            <small>1,610 lb • 65 PSI • M (81 MPH)</small>
+          </a>
+        
+          <a class="link-chip" href="/trailer-tires/st205-75r15-load-range-c-tandem-7k-utility-trailer/">
+            <span>ST205/75R15 Load C — Tandem 7,000 lb Open</span>
+            <small>1,820 lb • 50 PSI • M (81 MPH)</small>
+          </a>
+        
+      </div>
+    </section>
+
+    <section id="gear-ratios" class="card deferred-section">
+      <h2>40 Tire Diameter (31"–37") × Axle Gear Ratio (3.08–4.88) Charts</h2>
+      <p style="color:var(--text-muted);margin-top:0">Exact 70 MPH cruising engine speed across 6-speed, 8-speed, and 10-speed transmissions plus towing torque re-gear verdicts.</p>
+      <div class="matrix-grid">
+        
+          <a class="link-chip" href="/gear-ratio/31-inch-tires-3-08-gears/">
+            <span>31" Tires with 3.08 Gears</span>
+            <small>8-Spd 70 MPH: 1566 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/31-inch-tires-3-31-gears/">
+            <span>31" Tires with 3.31 Gears</span>
+            <small>8-Spd 70 MPH: 1683 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/31-inch-tires-3-55-gears/">
+            <span>31" Tires with 3.55 Gears</span>
+            <small>8-Spd 70 MPH: 1805 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/31-inch-tires-3-73-gears/">
+            <span>31" Tires with 3.73 Gears</span>
+            <small>8-Spd 70 MPH: 1897 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/31-inch-tires-4-10-gears/">
+            <span>31" Tires with 4.10 Gears</span>
+            <small>8-Spd 70 MPH: 2085 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/32-inch-tires-3-08-gears/">
+            <span>32" Tires with 3.08 Gears</span>
+            <small>8-Spd 70 MPH: 1517 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/32-inch-tires-3-21-gears/">
+            <span>32" Tires with 3.21 Gears</span>
+            <small>8-Spd 70 MPH: 1581 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/32-inch-tires-3-42-gears/">
+            <span>32" Tires with 3.42 Gears</span>
+            <small>8-Spd 70 MPH: 1685 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/32-inch-tires-3-55-gears/">
+            <span>32" Tires with 3.55 Gears</span>
+            <small>8-Spd 70 MPH: 1749 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/32-inch-tires-3-73-gears/">
+            <span>32" Tires with 3.73 Gears</span>
+            <small>8-Spd 70 MPH: 1838 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/32-inch-tires-4-10-gears/">
+            <span>32" Tires with 4.10 Gears</span>
+            <small>8-Spd 70 MPH: 2020 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-3-08-gears/">
+            <span>33" Tires with 3.08 Gears</span>
+            <small>8-Spd 70 MPH: 1471 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-3-21-gears/">
+            <span>33" Tires with 3.21 Gears</span>
+            <small>8-Spd 70 MPH: 1533 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-3-31-gears/">
+            <span>33" Tires with 3.31 Gears</span>
+            <small>8-Spd 70 MPH: 1581 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-3-55-gears/">
+            <span>33" Tires with 3.55 Gears</span>
+            <small>8-Spd 70 MPH: 1696 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-3-73-gears/">
+            <span>33" Tires with 3.73 Gears</span>
+            <small>8-Spd 70 MPH: 1782 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-3-92-gears/">
+            <span>33" Tires with 3.92 Gears</span>
+            <small>8-Spd 70 MPH: 1873 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-4-10-gears/">
+            <span>33" Tires with 4.10 Gears</span>
+            <small>8-Spd 70 MPH: 1959 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/33-inch-tires-4-56-gears/">
+            <span>33" Tires with 4.56 Gears</span>
+            <small>8-Spd 70 MPH: 2178 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/34-inch-tires-3-31-gears/">
+            <span>34" Tires with 3.31 Gears</span>
+            <small>8-Spd 70 MPH: 1535 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/34-inch-tires-3-42-gears/">
+            <span>34" Tires with 3.42 Gears</span>
+            <small>8-Spd 70 MPH: 1586 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/34-inch-tires-3-55-gears/">
+            <span>34" Tires with 3.55 Gears</span>
+            <small>8-Spd 70 MPH: 1646 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/34-inch-tires-3-73-gears/">
+            <span>34" Tires with 3.73 Gears</span>
+            <small>8-Spd 70 MPH: 1729 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/34-inch-tires-4-10-gears/">
+            <span>34" Tires with 4.10 Gears</span>
+            <small>8-Spd 70 MPH: 1901 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/34-inch-tires-4-56-gears/">
+            <span>34" Tires with 4.56 Gears</span>
+            <small>8-Spd 70 MPH: 2114 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-3-21-gears/">
+            <span>35" Tires with 3.21 Gears</span>
+            <small>8-Spd 70 MPH: 1446 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-3-31-gears/">
+            <span>35" Tires with 3.31 Gears</span>
+            <small>8-Spd 70 MPH: 1491 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-3-55-gears/">
+            <span>35" Tires with 3.55 Gears</span>
+            <small>8-Spd 70 MPH: 1599 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-3-73-gears/">
+            <span>35" Tires with 3.73 Gears</span>
+            <small>8-Spd 70 MPH: 1680 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-3-92-gears/">
+            <span>35" Tires with 3.92 Gears</span>
+            <small>8-Spd 70 MPH: 1766 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-4-10-gears/">
+            <span>35" Tires with 4.10 Gears</span>
+            <small>8-Spd 70 MPH: 1847 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-4-56-gears/">
+            <span>35" Tires with 4.56 Gears</span>
+            <small>8-Spd 70 MPH: 2054 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/35-inch-tires-4-88-gears/">
+            <span>35" Tires with 4.88 Gears</span>
+            <small>8-Spd 70 MPH: 2198 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/37-inch-tires-3-55-gears/">
+            <span>37" Tires with 3.55 Gears</span>
+            <small>8-Spd 70 MPH: 1513 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/37-inch-tires-3-73-gears/">
+            <span>37" Tires with 3.73 Gears</span>
+            <small>8-Spd 70 MPH: 1589 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/37-inch-tires-3-92-gears/">
+            <span>37" Tires with 3.92 Gears</span>
+            <small>8-Spd 70 MPH: 1670 revs/min • Under-Geared</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/37-inch-tires-4-10-gears/">
+            <span>37" Tires with 4.10 Gears</span>
+            <small>8-Spd 70 MPH: 1747 revs/min • Highway</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/37-inch-tires-4-56-gears/">
+            <span>37" Tires with 4.56 Gears</span>
+            <small>8-Spd 70 MPH: 1943 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/37-inch-tires-4-88-gears/">
+            <span>37" Tires with 4.88 Gears</span>
+            <small>8-Spd 70 MPH: 2079 revs/min • Balanced</small>
+          </a>
+        
+          <a class="link-chip" href="/gear-ratio/37-inch-tires-3-42-gears/">
+            <span>37" Tires with 3.42 Gears</span>
+            <small>8-Spd 70 MPH: 1457 revs/min • Under-Geared</small>
+          </a>
+        
+      </div>
+    </section>
+
+    
+    <section class="card deferred-section" aria-label="Frequently Asked Questions">
+      <h2>Frequently Asked Engineering Questions</h2>
+      <div class="faq-list">
+        
+          <details class="faq-item" open>
+            <summary>How much tire diameter increase is safe before speedometer recalibration is required?</summary>
+            <p>Most automotive engineers and OEM service manuals set ±3.0% overall diameter change as the threshold. Exceeding +3.0% causes your speedometer to read more than 2 MPH slow at 70 MPH, alters automatic transmission shift scheduling, and reduces effective axle torque.</p>
+          </details>
+        
+          <details class="faq-item" open>
+            <summary>How do larger truck tires change effective axle gear ratio?</summary>
+            <p>Effective axle gear ratio equals Factory Axle Ratio multiplied by (OEM Tire Diameter divided by New Tire Diameter). Moving from a 31.6-inch OEM tire to a 35.0-inch tire drops a 3.73 axle down to an effective 3.37 ratio, reducing low-end towing acceleration.</p>
+          </details>
+        
+          <details class="faq-item" open>
+            <summary>What is the difference between ST trailer tire Load Range D, E, F, and G?</summary>
+            <p>Each Load Range letter represents stronger sidewall ply construction and higher maximum cold inflation pressure (65 PSI for D, 80 PSI for E, 95 PSI for F, and 110 PSI for G), increasing single-tire weight capacity from ~2,040 lbs up to 4,400 lbs on 16-inch wheels.</p>
+          </details>
+        
+          <details class="faq-item" open>
+            <summary>How do you calculate highway engine speed at 70 MPH from tire size and gear ratio?</summary>
+            <p>Multiply 70 MPH by your axle gear ratio, your transmission top-gear overdrive ratio (for example 0.67 on an 8-speed automatic), and 336.135, then divide by the tire outer diameter in inches.</p>
+          </details>
+        
+      </div>
+    </section>
+  
+  
+        <section class="sister-widget deferred-section" aria-label="Sister Engineering Calculators">
+          <h3 style="margin:0;font-size:0.98rem">🔗 Complete Your Build — Sister Engineering Calculators</h3>
+          <div class="sister-grid">
+            <a class="sister-card" href="https://townmatrix.com" rel="noopener"><strong>📍 TownMatrix.com</strong>Compare county property taxes, cost-of-living indexes, and relocation telemetry across US towns →</a>
+            <a class="sister-card" href="https://wattsurgematrix.com" rel="noopener"><strong>🔋 WattSurgeMatrix.com</strong>Powering a shop air compressor, welder, or RV trailer AC off-grid? Check generator surge watts →</a>
+            <a class="sister-card" href="https://slabyardmatrix.com" rel="noopener"><strong>🧱 SlabYardMatrix.com</strong>Pouring a garage shop floor, RV parking pad, or driveway apron? Calculate exact concrete yards &amp; gravel →</a>
+            <a class="sister-card" href="https://wiresizematrix.com" rel="noopener"><strong>⚡ WireSizeMatrix.com</strong>Wiring a detached workshop, 50A RV shore pedestal, or EV truck charger? Size exact NEC wire gauge →</a>
+          </div>
+        </section>
+      </main>
+
+      <aside class="sidebar-col">
+        <div class="ad-slot ad-sidebar" data-ad-slot="sidebar-skyscraper" aria-hidden="true"></div>
+        <div class="card">
+          <h3 style="margin-top:0;font-size:0.98rem">High-Intent Fitment Shortcuts</h3>
+          <div class="sidebar-list">
+            <a class="link-chip" href="/compare/265-70r17-vs-285-70r17/">265/70R17 vs 285/70R17<small>+1.10" Dia • +3.5% Speedo</small></a><a class="link-chip" href="/compare/275-65r18-vs-295-70r18/">275/65R18 vs 295/70R18<small>+2.18" Dia • Leveled King</small></a><a class="link-chip" href="/compare/275-60r20-vs-35x12-50r20/">275/60R20 vs 35x12.50R20<small>+2.01" Dia • 4" Lift Spec</small></a><a class="link-chip" href="/trucks/ford-f-150-2021-2026-4wd/">Ford F-150 (2021–2026) 4WD<small>Max Stock, Leveled &amp; Lifted</small></a><a class="link-chip" href="/trucks/toyota-tacoma-3rd-gen-2016-2023-4wd/">Toyota Tacoma 3rd Gen 4WD<small>265/75R16 vs 285/75R16 CMC</small></a><a class="link-chip" href="/trailer-tires/st235-80r16-load-range-e/">ST235/80R16 Load Range E<small>3,520 lb • 80 PSI • 87 MPH</small></a><a class="link-chip" href="/trailer-tires/st225-75r15-load-range-e/">ST225/75R15 Load Range E<small>2,830 lb • 80 PSI • Tandem</small></a><a class="link-chip" href="/gear-ratio/35-inch-tires-4-10-gears/">35" Tires with 4.10 Gears<small>Highway &amp; Towing Analysis</small></a><a class="link-chip" href="/gear-ratio/33-inch-tires-3-73-gears/">33" Tires with 3.73 Gears<small>Overdrive Engine Speed Spec</small></a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about/">Engineering Methodology</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Use</a>
+        <a href="/contact/">Contact</a>
+        <a href="/sitemap.xml">XML Sitemap</a>
+      </div>
+      <p>&copy; 2026 TireRatioMatrix. Tire outer diameter, circumference, revolutions per mile (63,360 / πD), speedometer drift, and axle gearing calculations follow Tire and Rim Association (TRA) nominal geometry standards. Always inspect physical UCA, crash-bar, and fender clearance at full lock and suspension compression before driving.</p>
+    </div>
+  </footer>
+
+  <div id="binder-backdrop" class="binder-backdrop"></div>
+  <aside id="binder-drawer" class="binder-drawer" aria-hidden="true" aria-label="Saved Tire Fitment Binder">
+    <div class="binder-header">
+      <h3 style="margin:0">📌 Saved Tire Fitment Binder</h3>
+      <button id="btn-close-binder" class="btn" type="button" style="padding:5px 10px">✕ Close</button>
+    </div>
+    <div id="binder-items" class="binder-items"></div>
+    <div style="margin-top:12px;border-top:1px solid var(--border);padding-top:10px;display:flex;gap:8px">
+      <button id="btn-clear-binder" class="btn" type="button" style="flex:1;justify-content:center">Clear All</button>
+    </div>
+  </aside>
+
+  <script src="/assets/app.2d9a2b9d.js" defer></script>
+</body>
+</html>
