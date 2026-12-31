@@ -340,7 +340,7 @@ function renderLayout({ title, description, h1, canonicalPath, breadcrumbs, json
       <aside class="sidebar-col">
         <div class="ad-slot ad-sidebar" data-ad-slot="sidebar-skyscraper" aria-hidden="true"></div>
         <div class="card">
-          <h3 style="margin-top:0;font-size:0.98rem">High-Intent Fitment Shortcuts</h3>
+          <h3 style="margin-top:0;font-size:0.98rem">Popular Fitment Shortcuts</h3>
           <div class="sidebar-list">
             ${(sidebarLinks || []).map(l => `<a class="link-chip" href="${l.url}">${escapeHtml(l.label)}${l.sub ? `<small>${escapeHtml(l.sub)}</small>` : ''}</a>`).join('')}
           </div>
